@@ -1,0 +1,2628 @@
+{
+  "academicHeads": [
+    {
+      "id": "head-001",
+      "category": "academicHeads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Pankaj_PGT.png",
+      "lines": [
+        "Mr. Pankaj Kumar",
+        "Head",
+        "(Foundation Sections)"
+      ]
+    },
+    {
+      "id": "head-002",
+      "category": "academicHeads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sandeep_TGT2.jpg",
+      "lines": [
+        "Mr. Sandeep Yadav",
+        "Head",
+        "(Secondary Wing)"
+      ]
+    },
+    {
+      "id": "head-003",
+      "category": "academicHeads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Varsha_TGT1.jpg",
+      "lines": [
+        "Ms. Varsha Kundu",
+        "Head",
+        "(Middle Wing)"
+      ]
+    },
+    {
+      "id": "head-004",
+      "category": "academicHeads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Anupama%20sharma(1).jpeg",
+      "lines": [
+        "Ms. Anupama Sharma",
+        "Head",
+        "(Primary Wing)"
+      ]
+    }
+  ],
+  "subjectExperts": [
+    {
+      "id": "expert-001",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/PankajSaini_WingHeadPGT_PhysicsExpert.jpg",
+      "lines": [
+        "Mr. Pankaj Kumar (Physics Expert)"
+      ]
+    },
+    {
+      "id": "expert-002",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/LakshmanJangid_PhysicsExpert.jpg",
+      "lines": [
+        "Mr. Lakshman Jangid"
+      ]
+    },
+    {
+      "id": "expert-003",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Raju_PhysicsExpert.jpg",
+      "lines": [
+        "Mr. Raju"
+      ]
+    },
+    {
+      "id": "expert-004",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Sakshi_PhysicsExpert.jpg",
+      "lines": [
+        "Ms. Sakshi"
+      ]
+    },
+    {
+      "id": "expert-005",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/ManojKumarSwami_ChemistryExpert.jpg",
+      "lines": [
+        "Mr. Manoj Kumar Swami"
+      ]
+    },
+    {
+      "id": "expert-006",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/ManojParmar_ChemistryExpert.jpg",
+      "lines": [
+        "Mr. Manoj Parmar"
+      ]
+    },
+    {
+      "id": "expert-007",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/VikramSingh_ChemistryExpert.jpg",
+      "lines": [
+        "Mr. Vikram Singh"
+      ]
+    },
+    {
+      "id": "expert-008",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Abhishek_ChemistryExpert.jpg",
+      "lines": [
+        "Mr. Abhishek"
+      ]
+    },
+    {
+      "id": "expert-009",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Nitin_BotonyExpert.jpg",
+      "lines": [
+        "Mr. Nitin Kumar"
+      ]
+    },
+    {
+      "id": "expert-010",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/JunaidAlam_ZoologyExpert.jpg",
+      "lines": [
+        "Mr. Junaid Alam"
+      ]
+    },
+    {
+      "id": "expert-011",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Ankur_MathsExpert.jpg",
+      "lines": [
+        "Mr. Ankur"
+      ]
+    },
+    {
+      "id": "expert-012",
+      "category": "subjectExperts",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Manish_MathsExpert.jpg",
+      "lines": [
+        "Mr. Manish"
+      ]
+    }
+  ],
+  "pgt": [
+    {
+      "id": "pgt-001",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Parminder_BStPGT.jpg",
+      "lines": [
+        "Mr. Parminder"
+      ]
+    },
+    {
+      "id": "pgt-002",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/PankajSaini_WingHeadPGT_PhysicsExpert.jpg",
+      "lines": [
+        "Mr. Pankaj Kumar (Physics Expert)"
+      ]
+    },
+    {
+      "id": "pgt-003",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/CPSharma_AccountancyPGT.jpg",
+      "lines": [
+        "Mr. C.P. Sharma"
+      ]
+    },
+    {
+      "id": "pgt-004",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Shubham_Rao_Business_Studies.jpeg",
+      "lines": [
+        "Ms. Shubham Rao"
+      ]
+    },
+    {
+      "id": "pgt-005",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/AnuKumari_BiologyPGT.jpg",
+      "lines": [
+        "Ms. Anu Kumari"
+      ]
+    },
+    {
+      "id": "pgt-006",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/SangeetaRohilla_BiologyPGT.jpg",
+      "lines": [
+        "Ms. Sangeeta Rohilla"
+      ]
+    },
+    {
+      "id": "pgt-007",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/VijayalakshmiA_ComputerSciencePGT.jpg",
+      "lines": [
+        "Ms. Vijayalakshmi A"
+      ]
+    },
+    {
+      "id": "pgt-008",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Parveen_ChemistryPGT.jpg",
+      "lines": [
+        "Mr. Parveen"
+      ]
+    },
+    {
+      "id": "pgt-009",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohiniBindal_ChemistryPGT.jpg",
+      "lines": [
+        "Rohini Bindal"
+      ]
+    },
+    {
+      "id": "pgt-010",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohitThakur_ChemistryPGT.jpg",
+      "lines": [
+        "Mr. Rohit Thakur"
+      ]
+    },
+    {
+      "id": "pgt-011",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Sandeep_ChemistryPGT.jpg",
+      "lines": [
+        "Mr. Sandeep"
+      ]
+    },
+    {
+      "id": "pgt-012",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/HeenaKhurana_EcoPGT.jpg",
+      "lines": [
+        "Ms. Heena Khurana"
+      ]
+    },
+    {
+      "id": "pgt-013",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Anurag_EnglishPGT.JPG",
+      "lines": [
+        "Mr. Anurag"
+      ]
+    },
+    {
+      "id": "pgt-014",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/GarimaSahajwalla_EnglishPGT.jpg",
+      "lines": [
+        "Ms. Garima Sahajwalla"
+      ]
+    },
+    {
+      "id": "pgt-015",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/MoumitaSadhu_EnglishExpert.jpg",
+      "lines": [
+        "Ms. Moumita Sadhu"
+      ]
+    },
+    {
+      "id": "pgt-016",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/PoojaMoudgil_EnglishPGT.jpg",
+      "lines": [
+        "Ms. Pooja Moudgil"
+      ]
+    },
+    {
+      "id": "pgt-017",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Shalu_EnglishPGT.jpg",
+      "lines": [
+        "Ms. Shalu"
+      ]
+    },
+    {
+      "id": "pgt-018",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Vinay_EnglishPGT.jpg",
+      "lines": [
+        "Ms. Vinay"
+      ]
+    },
+    {
+      "id": "pgt-019",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/DilbagSingh_FineArtsPGT.jpg",
+      "lines": [
+        "Mr. Dilbag Singh"
+      ]
+    },
+    {
+      "id": "pgt-020",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohitJangra_GeographyPGT.jpg",
+      "lines": [
+        "Mr. Rohit Jangra"
+      ]
+    },
+    {
+      "id": "pgt-021",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Anju_HindiPGT.jpg",
+      "lines": [
+        "Ms. Anju"
+      ]
+    },
+    {
+      "id": "pgt-022",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/SudhirSharma_HistoryPGT.jpg",
+      "lines": [
+        "Mr. Sudhir Sharma"
+      ]
+    },
+    {
+      "id": "pgt-023",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Balkesh_MathsPGT.jpg",
+      "lines": [
+        "Mr. Balkesh Bhardwaj"
+      ]
+    },
+    {
+      "id": "pgt-024",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Chetan_MathematicsPGT.jpg",
+      "lines": [
+        "Mr. Chetan Yadav"
+      ]
+    },
+    {
+      "id": "pgt-025",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/JoginderDeswal_MathsPGT.jpg",
+      "lines": [
+        "Mr. Joginder Deswal"
+      ]
+    },
+    {
+      "id": "pgt-026",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Mayank_MathsPGT.jpg",
+      "lines": [
+        "Mr. Mayank"
+      ]
+    },
+    {
+      "id": "pgt-027",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/NitinSharma_MathsPGT.jpg",
+      "lines": [
+        "Mr. Nitin Sharma"
+      ]
+    },
+    {
+      "id": "pgt-028",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/LaxmiKanta_MusicPGT.jpg",
+      "lines": [
+        "Ms. Laxmi Kanta"
+      ]
+    },
+    {
+      "id": "pgt-029",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Rajender_MusicPGT.png",
+      "lines": [
+        "Mr. Rajender"
+      ]
+    },
+    {
+      "id": "pgt-030",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Salim_MusicPGT.jpg",
+      "lines": [
+        "Mr. Salim"
+      ]
+    },
+    {
+      "id": "pgt-031",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RiteshKumar_NCC_PGT.jpg",
+      "lines": [
+        "Mr. Ritesh Kumar"
+      ]
+    },
+    {
+      "id": "pgt-032",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/DeepakYadav_PhyEduPGT.jpg",
+      "lines": [
+        "Mr. Deepak Yadav"
+      ]
+    },
+    {
+      "id": "pgt-033",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Rupesh_PhyEduPGT.jpg",
+      "lines": [
+        "Mr. Rupesh"
+      ]
+    },
+    {
+      "id": "pgt-034",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/UpdeshChauhan_PhyEduPGT.jpg",
+      "lines": [
+        "Mr. Updesh Chauhan"
+      ]
+    },
+    {
+      "id": "pgt-035",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/pgt/Ankit_PhysicsPGT.jpg",
+      "lines": [
+        "Mr. Ankit"
+      ]
+    },
+    {
+      "id": "pgt-036",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Ashish_MathsPGT.jpg",
+      "lines": [
+        "Mr. Ashish"
+      ]
+    },
+    {
+      "id": "pgt-037",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Sumit_PhysicsPGT.jpg",
+      "lines": [
+        "Mr. Sumit"
+      ]
+    },
+    {
+      "id": "pgt-038",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/VikasJha_PhysicsPGT.jpg",
+      "lines": [
+        "Mr. Vikas Jha"
+      ]
+    },
+    {
+      "id": "pgt-039",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/JyotiMalik_PolScPGT.jpg",
+      "lines": [
+        "Ms. Jyoti Malik"
+      ]
+    },
+    {
+      "id": "pgt-040",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Nitin_PsychologyPGT.jpg",
+      "lines": [
+        "Mr. Nitin"
+      ]
+    },
+    {
+      "id": "pgt-041",
+      "category": "pgt",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Akshay_SocialSciencePGT.jpg",
+      "lines": [
+        "Mr. Akshay"
+      ]
+    }
+  ],
+  "tgt2": [
+    {
+      "id": "tgt2-001",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sandeep_TGT2.jpg",
+      "lines": [
+        "Mr. Sandeep Yadav"
+      ]
+    },
+    {
+      "id": "tgt2-002",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Chemistry_NimishaChauhan.jpg",
+      "lines": [
+        "Ms. Nimisha Chauhan (Academic Incharge, Grade X)"
+      ]
+    },
+    {
+      "id": "tgt2-003",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_SunilDutt.jpg",
+      "lines": [
+        "Mr. Sunil Dutt (Academic Incharge, Grade IX)"
+      ]
+    },
+    {
+      "id": "tgt2-004",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Ravi%20Maths.jpg",
+      "lines": [
+        "Mr. Ravi Kumar (Academic Incharge,",
+        "Grade IX-X Foundations)"
+      ]
+    },
+    {
+      "id": "tgt2-005",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_DushyantArya.jpg",
+      "lines": [
+        "Mr. Dushyant Arya English"
+      ]
+    },
+    {
+      "id": "tgt2-006",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Hindi_MLS.jpg",
+      "lines": [
+        "Mr. Munna Lal Shastri Hindi & Sanskrit"
+      ]
+    },
+    {
+      "id": "tgt2-007",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_Latesh.jpg",
+      "lines": [
+        "Ms. Latesh Singh Maths"
+      ]
+    },
+    {
+      "id": "tgt2-008",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Parveen%20Physics.jpg",
+      "lines": [
+        "Mr. Parveen Physics"
+      ]
+    },
+    {
+      "id": "tgt2-009",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Chem_Rajat.jpg",
+      "lines": [
+        "Mr. Rajat Chemistry"
+      ]
+    },
+    {
+      "id": "tgt2-010",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Babita%20Biology.jpg",
+      "lines": [
+        "Ms. Babita Dhavaria Biology"
+      ]
+    },
+    {
+      "id": "tgt2-011",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_PoonamRao1.jpg",
+      "lines": [
+        "Ms. Poonam Yadav Social Science"
+      ]
+    },
+    {
+      "id": "tgt2-012",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/hb1.jpg",
+      "lines": [
+        "Mr. Hariom Bhardwaj Artificial Intelligence"
+      ]
+    },
+    {
+      "id": "tgt2-013",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Kanwar%20PTI.jpg",
+      "lines": [
+        "Mr. Kanwar Shan Physical Education"
+      ]
+    },
+    {
+      "id": "tgt2-014",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_DushyantArya.jpg",
+      "lines": [
+        "Mr. Dushyant Arya"
+      ]
+    },
+    {
+      "id": "tgt2-015",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_PaulTirkey.jpg",
+      "lines": [
+        "Mr. Paul Tirkey"
+      ]
+    },
+    {
+      "id": "tgt2-016",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Seema%20English.JPG",
+      "lines": [
+        "Ms. Seema Yadav"
+      ]
+    },
+    {
+      "id": "tgt2-017",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/English/TGT2_Eng_Avani_Joshi.jpg",
+      "lines": [
+        "Ms. Avani Joshi"
+      ]
+    },
+    {
+      "id": "tgt2-018",
+      "category": "tgt2",
+      "image": "https://www.rpsdharuhera.edu.in/URL_Here",
+      "lines": [
+        "Mr. Naveen"
+      ]
+    },
+    {
+      "id": "tgt2-019",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sarita%20Hindi.jpg",
+      "lines": [
+        "Ms. Sarita Rao"
+      ]
+    },
+    {
+      "id": "tgt2-020",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Hindi_MLS.jpg",
+      "lines": [
+        "Mr. Munna Lal Shastri"
+      ]
+    },
+    {
+      "id": "tgt2-021",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vijay%20Hindi.jpg",
+      "lines": [
+        "Mr. Vijay Kumar"
+      ]
+    },
+    {
+      "id": "tgt2-022",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sanju%20Hindi.JPG",
+      "lines": [
+        "Ms. Sanju Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-023",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Mukesh_Hindi.jpg",
+      "lines": [
+        "Mr. Mukesh Verma"
+      ]
+    },
+    {
+      "id": "tgt2-024",
+      "category": "tgt2",
+      "image": "https://www.rpsdharuhera.edu.in/URL_Here",
+      "lines": [
+        "Mr. Rajender Saini"
+      ]
+    },
+    {
+      "id": "tgt2-025",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_SunilDutt.jpg",
+      "lines": [
+        "Mr. Sunil Dutt"
+      ]
+    },
+    {
+      "id": "tgt2-026",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_Latesh.jpg",
+      "lines": [
+        "Ms. Latesh Singh"
+      ]
+    },
+    {
+      "id": "tgt2-027",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Maths/TGT2_Maths_Durvesh.jpg",
+      "lines": [
+        "Mr. Durvesh"
+      ]
+    },
+    {
+      "id": "tgt2-028",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Ravi%20Maths.JPG",
+      "lines": [
+        "Mr. Ravi Kumar"
+      ]
+    },
+    {
+      "id": "tgt2-029",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Deepak%20Maths.jpg",
+      "lines": [
+        "Mr. Deepak Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-030",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Maths/TGT2_Maths_Saurabh_Saini.jpg",
+      "lines": [
+        "Mr. Saurabh Saini"
+      ]
+    },
+    {
+      "id": "tgt2-031",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Physics_RajpalRathi.jpg",
+      "lines": [
+        "Mr. Rajpal Rathi"
+      ]
+    },
+    {
+      "id": "tgt2-032",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vikrant%20Physics.jpg",
+      "lines": [
+        "Mr. Vikrant Bhardwaj"
+      ]
+    },
+    {
+      "id": "tgt2-033",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Parveen%20Physics.jpg",
+      "lines": [
+        "Mr. Parveen"
+      ]
+    },
+    {
+      "id": "tgt2-034",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Nisha%20Physics.jpg",
+      "lines": [
+        "Ms. Nisha Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-035",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Phy_Amrendra_Pratap_Singh.jpg",
+      "lines": [
+        "Mr. Amrendra Pratap Singh"
+      ]
+    },
+    {
+      "id": "tgt2-036",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Chemistry_NimishaChauhan.jpg",
+      "lines": [
+        "Ms. Nimisha Chauhan"
+      ]
+    },
+    {
+      "id": "tgt2-037",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Bio_Kaberi_Pal.jpg",
+      "lines": [
+        "Ms. Kaberi Pal"
+      ]
+    },
+    {
+      "id": "tgt2-038",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Chem_Rajat.jpg",
+      "lines": [
+        "Mr. Rajat"
+      ]
+    },
+    {
+      "id": "tgt2-039",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/TGT_Chem_KhushbooYadav.png",
+      "lines": [
+        "Ms. Khushboo Yadav"
+      ]
+    },
+    {
+      "id": "tgt2-040",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/TGT_Chem_NikitaRao.jpeg",
+      "lines": [
+        "Ms. Nikita Rao"
+      ]
+    },
+    {
+      "id": "tgt2-041",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Biology_SunilKaushik.jpg",
+      "lines": [
+        "Mr. Sunil Kaushik"
+      ]
+    },
+    {
+      "id": "tgt2-042",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Biology_RuchiSharma.jpg",
+      "lines": [
+        "Ms. Ruchi Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-043",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Babita%20Biology.jpg",
+      "lines": [
+        "Ms. Babita Dhavaria"
+      ]
+    },
+    {
+      "id": "tgt2-044",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Bio_Jyoti_Sharma.jpg",
+      "lines": [
+        "Ms. Jyoti Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-045",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_PoonamRao1.jpg",
+      "lines": [
+        "Ms. Poonam Rao"
+      ]
+    },
+    {
+      "id": "tgt2-046",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_RekhaYadav.jpg",
+      "lines": [
+        "Ms. Rekha Yadav"
+      ]
+    },
+    {
+      "id": "tgt2-047",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sst/TGT2_SSt_Bharti.jpg",
+      "lines": [
+        "Ms. Bharti"
+      ]
+    },
+    {
+      "id": "tgt2-048",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sst/TGT2_SSt_Meena_Joshi.jpg",
+      "lines": [
+        "Ms. Meena Joshi"
+      ]
+    },
+    {
+      "id": "tgt2-049",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vijeyta%20Ssc.jpg",
+      "lines": [
+        "Ms. Vijeyta Sharma"
+      ]
+    },
+    {
+      "id": "tgt2-050",
+      "category": "tgt2",
+      "image": "https://www.rpsdharuhera.edu.in/URL_Here",
+      "lines": [
+        "Ms. Simran"
+      ]
+    },
+    {
+      "id": "tgt2-051",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/hb1.jpg",
+      "lines": [
+        "Mr. Hariom Bhardwaj"
+      ]
+    },
+    {
+      "id": "tgt2-052",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/VijayLakshmi%20IT.jpg",
+      "lines": [
+        "Ms. Vijayalakshmi.A"
+      ]
+    },
+    {
+      "id": "tgt2-053",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Mansi%20IT.jpg",
+      "lines": [
+        "Ms. Mansi Tyagi"
+      ]
+    },
+    {
+      "id": "tgt2-054",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vandana%20IT.jpg",
+      "lines": [
+        "Ms. Vandana Shrivastava"
+      ]
+    },
+    {
+      "id": "tgt2-055",
+      "category": "tgt2",
+      "image": "https://www.rpsdharuhera.edu.in/URL_Here",
+      "lines": [
+        "Mr. Narender Kumar"
+      ]
+    },
+    {
+      "id": "tgt2-056",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Kanwar%20PTI.jpg",
+      "lines": [
+        "Mr. Kanwar Shan"
+      ]
+    },
+    {
+      "id": "tgt2-057",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sports/TGT2_DPE_Diksha_Negi_NCC_Instructor.jpg",
+      "lines": [
+        "Ms. Diksha Negi"
+      ]
+    },
+    {
+      "id": "tgt2-058",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sports/TGT2_TT_Mamta%20Verma.jpg",
+      "lines": [
+        "Ms. Mamta Verma"
+      ]
+    },
+    {
+      "id": "tgt2-059",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Rishipal%20Theatre.jpg",
+      "lines": [
+        "Dr. Rishipal Yogi Theatre"
+      ]
+    },
+    {
+      "id": "tgt2-060",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/RenuUpreti_TGT_WN.png",
+      "lines": [
+        "Ms. Renu Upreti Counsellor"
+      ]
+    },
+    {
+      "id": "tgt2-061",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Asstt_GeetaSawaria.jpg",
+      "lines": [
+        "Ms. Geeta Sawaria"
+      ]
+    },
+    {
+      "id": "tgt2-062",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Operators/Rakesh_Kumar_Computer_Operator.jpg",
+      "lines": [
+        "Mr. Rakesh Kumar"
+      ]
+    },
+    {
+      "id": "tgt2-063",
+      "category": "tgt2",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Operators/Sonu_Kumar_Computer_Operator.jpg",
+      "lines": [
+        "Mr. Sonu Kumar"
+      ]
+    }
+  ],
+  "tgt1": [
+    {
+      "id": "tgt1-001",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Varsha%20Kundu%20Middle%20Wing%20Head.jpg",
+      "lines": [
+        "Ms. Varsha Kundu"
+      ]
+    },
+    {
+      "id": "tgt1-002",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Sheetal%20Yadav%20Editor%20%26%20IDs%20Coordinator.jpg",
+      "lines": [
+        "Ms. Sheetal Yadav"
+      ]
+    },
+    {
+      "id": "tgt1-003",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Monika%20Attri%20Academic_Incharge_VIII.jpg",
+      "lines": [
+        "Ms. Monika (Coordinator Grade VI)"
+      ]
+    },
+    {
+      "id": "tgt1-004",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Pooja%20Dhima%20Coordinator_VII.jpg",
+      "lines": [
+        "Ms. Pooja Dhiman (Coordinator Grade VIII)"
+      ]
+    },
+    {
+      "id": "tgt1-005",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Ms_%20Shally.jpeg",
+      "lines": [
+        "Ms. Shelly Gupta (Academic Incharge Grade VII)"
+      ]
+    },
+    {
+      "id": "tgt1-006",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Yogesh%20-%20AcademicIncharge%20Scholars.jpg",
+      "lines": [
+        "Mr. Yogesh Kumar Academic Incharge",
+        "(Scholars VI - VIII)"
+      ]
+    },
+    {
+      "id": "tgt1-007",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Salesh%20ActivityCoordinator.jpg",
+      "lines": [
+        "Ms. Salesh Activity Coordinator (VI-VIII)"
+      ]
+    },
+    {
+      "id": "tgt1-008",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Ms%20Priya.jpeg",
+      "lines": [
+        "Ms. Priya Pandita Exam Incharge (VI-VIII)"
+      ]
+    },
+    {
+      "id": "tgt1-009",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sapna.jpg",
+      "lines": [
+        "Ms. Sapna"
+      ]
+    },
+    {
+      "id": "tgt1-010",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Kiran%20Yadav.jpg",
+      "lines": [
+        "Ms. Kiran Yadav"
+      ]
+    },
+    {
+      "id": "tgt1-011",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sandeep.jpg",
+      "lines": [
+        "Mr. Sandeep"
+      ]
+    },
+    {
+      "id": "tgt1-012",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Neelam.jpg",
+      "lines": [
+        "Ms. Neelam Singh"
+      ]
+    },
+    {
+      "id": "tgt1-013",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Meenaxi.jpg",
+      "lines": [
+        "Ms. Meenaxi"
+      ]
+    },
+    {
+      "id": "tgt1-014",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sarita%20Mathur.jpg",
+      "lines": [
+        "Ms. Sarita Mathur"
+      ]
+    },
+    {
+      "id": "tgt1-015",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sandeep%20Kumari.jpg",
+      "lines": [
+        "Ms. Sandeep Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-016",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Seema.jpg",
+      "lines": [
+        "Ms. Seema"
+      ]
+    },
+    {
+      "id": "tgt1-017",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Savita.jpg",
+      "lines": [
+        "Ms. Savita"
+      ]
+    },
+    {
+      "id": "tgt1-018",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Santosh.jpg",
+      "lines": [
+        "Ms. Santosh"
+      ]
+    },
+    {
+      "id": "tgt1-019",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Rishi%20Pal%20Singh.jpg",
+      "lines": [
+        "Mr. Rishipal"
+      ]
+    },
+    {
+      "id": "tgt1-020",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/Mr_%20Parveen.jpeg",
+      "lines": [
+        "Mr. Parveen Kumar"
+      ]
+    },
+    {
+      "id": "tgt1-021",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Vidyotma.jpg",
+      "lines": [
+        "Ms. Vidyotma"
+      ]
+    },
+    {
+      "id": "tgt1-022",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Meena.jpg",
+      "lines": [
+        "Ms. Meena"
+      ]
+    },
+    {
+      "id": "tgt1-023",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Ruchi.jpg",
+      "lines": [
+        "Ms. Ruchi"
+      ]
+    },
+    {
+      "id": "tgt1-024",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Sudhanshu.jpg",
+      "lines": [
+        "Mr. Sudhanshu"
+      ]
+    },
+    {
+      "id": "tgt1-025",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Savita.jpg",
+      "lines": [
+        "Ms. Savita"
+      ]
+    },
+    {
+      "id": "tgt1-026",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_ShilpaVasudeva.jpg",
+      "lines": [
+        "Ms. Shilpa"
+      ]
+    },
+    {
+      "id": "tgt1-027",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_FilisitaTirkey.jpg",
+      "lines": [
+        "Ms. Filisita"
+      ]
+    },
+    {
+      "id": "tgt1-028",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_NeelamSingh.jpg",
+      "lines": [
+        "Ms. Neelam Singh"
+      ]
+    },
+    {
+      "id": "tgt1-029",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Rajesh.jpg",
+      "lines": [
+        "Ms. Rajesh"
+      ]
+    },
+    {
+      "id": "tgt1-030",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Sharanjeet_Kaur.jpg",
+      "lines": [
+        "Ms. Sharanjeet Kaur"
+      ]
+    },
+    {
+      "id": "tgt1-031",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_DeepakGupta.jpg",
+      "lines": [
+        "Mr. Deepak Gupta"
+      ]
+    },
+    {
+      "id": "tgt1-032",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Tammana.jpeg",
+      "lines": [
+        "Ms. Tamanna Sharma"
+      ]
+    },
+    {
+      "id": "tgt1-033",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Sunil_Japanese.jpg",
+      "lines": [
+        "Mr. Sunil"
+      ]
+    },
+    {
+      "id": "tgt1-034",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Garima.jpg",
+      "lines": [
+        "Ms. Garima"
+      ]
+    },
+    {
+      "id": "tgt1-035",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Anisha.jpeg",
+      "lines": [
+        "Ms. Anisha"
+      ]
+    },
+    {
+      "id": "tgt1-036",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Harsha.jpeg",
+      "lines": [
+        "Ms. Harsha"
+      ]
+    },
+    {
+      "id": "tgt1-037",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Neetu%20singh.jpeg",
+      "lines": [
+        "Ms. Neetu Singh"
+      ]
+    },
+    {
+      "id": "tgt1-038",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Ranpreet.jpeg",
+      "lines": [
+        "Ms. Ranpreet"
+      ]
+    },
+    {
+      "id": "tgt1-039",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Rinu.jpeg",
+      "lines": [
+        "Ms. Rinu"
+      ]
+    },
+    {
+      "id": "tgt1-040",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/ms_payal.jpeg",
+      "lines": [
+        "Ms. Payal"
+      ]
+    },
+    {
+      "id": "tgt1-041",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Poonam.jpg",
+      "lines": [
+        "Ms. Poonam Sharma VVM Incharge"
+      ]
+    },
+    {
+      "id": "tgt1-042",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Kavita.jpg",
+      "lines": [
+        "Ms. Kavita"
+      ]
+    },
+    {
+      "id": "tgt1-043",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Puja.jpg",
+      "lines": [
+        "Ms. Pooja"
+      ]
+    },
+    {
+      "id": "tgt1-044",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Ms_%20Sudesh.jpeg",
+      "lines": [
+        "Ms. Sudesh"
+      ]
+    },
+    {
+      "id": "tgt1-045",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Amit.jpg",
+      "lines": [
+        "Mr. Amit"
+      ]
+    },
+    {
+      "id": "tgt1-046",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Niharika.jpg",
+      "lines": [
+        "Ms. Niharika"
+      ]
+    },
+    {
+      "id": "tgt1-047",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Garima.jpg",
+      "lines": [
+        "Ms. Garima"
+      ]
+    },
+    {
+      "id": "tgt1-048",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Amit_Bio.jpg",
+      "lines": [
+        "Mr. Amit"
+      ]
+    },
+    {
+      "id": "tgt1-049",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Sushma.jpg",
+      "lines": [
+        "Ms. Sushma"
+      ]
+    },
+    {
+      "id": "tgt1-050",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Jyoti.jpg",
+      "lines": [
+        "Ms. Jyoti"
+      ]
+    },
+    {
+      "id": "tgt1-051",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Kajal.jpg",
+      "lines": [
+        "Ms. Kajal"
+      ]
+    },
+    {
+      "id": "tgt1-052",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Mr_%20Hemant.jpeg",
+      "lines": [
+        "Mr. Hemant"
+      ]
+    },
+    {
+      "id": "tgt1-053",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Mr_%20Sonu.jpeg",
+      "lines": [
+        "Mr. Sonu"
+      ]
+    },
+    {
+      "id": "tgt1-054",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Ms_%20Sarita%20Kumari.jpeg",
+      "lines": [
+        "Ms. Sarita Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-055",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Ms_%20Sudesh.jpeg",
+      "lines": [
+        "Ms. Sudesh"
+      ]
+    },
+    {
+      "id": "tgt1-056",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Geetha.jpg",
+      "lines": [
+        "Ms. Geetha"
+      ]
+    },
+    {
+      "id": "tgt1-057",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Suresh.jpg",
+      "lines": [
+        "Mr. Suresh"
+      ]
+    },
+    {
+      "id": "tgt1-058",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Annu.jpg",
+      "lines": [
+        "Ms. Annu"
+      ]
+    },
+    {
+      "id": "tgt1-059",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Bably.jpg",
+      "lines": [
+        "Ms. Bably"
+      ]
+    },
+    {
+      "id": "tgt1-060",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Ritika.jpg",
+      "lines": [
+        "Ms. Ritika"
+      ]
+    },
+    {
+      "id": "tgt1-061",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Charu.jpg",
+      "lines": [
+        "Ms. Charu"
+      ]
+    },
+    {
+      "id": "tgt1-062",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Mahesh.jpg",
+      "lines": [
+        "Mr. Mahesh"
+      ]
+    },
+    {
+      "id": "tgt1-063",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Rajesh%20Kumari.jpeg",
+      "lines": [
+        "Ms. Rajesh Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-064",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Sarita.jpeg",
+      "lines": [
+        "Ms. Sarita"
+      ]
+    },
+    {
+      "id": "tgt1-065",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Abhishek.jpg",
+      "lines": [
+        "Mr. Abhishek"
+      ]
+    },
+    {
+      "id": "tgt1-066",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Dayawanti.jpg",
+      "lines": [
+        "Ms. Dayawanti"
+      ]
+    },
+    {
+      "id": "tgt1-067",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Anshu%20Chauhan.jpeg",
+      "lines": [
+        "Ms. Anshu Chauhan"
+      ]
+    },
+    {
+      "id": "tgt1-068",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Arti%20Kumari.jpeg",
+      "lines": [
+        "Ms. Arti Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-069",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Rajesh%20Kumari.jpeg",
+      "lines": [
+        "Ms. Rajesh Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-070",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/TGT_Reasoning%20Rinku.jpg",
+      "lines": [
+        "Ms. Rinku"
+      ]
+    },
+    {
+      "id": "tgt1-071",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/TGT_Reasoning%20Sunita.jpg",
+      "lines": [
+        "Ms. Sunita"
+      ]
+    },
+    {
+      "id": "tgt1-072",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/Mr_%20Neeraj.jpeg",
+      "lines": [
+        "Mr. Neeraj"
+      ]
+    },
+    {
+      "id": "tgt1-073",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Sushma.jpg",
+      "lines": [
+        "Ms. Sushma"
+      ]
+    },
+    {
+      "id": "tgt1-074",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Jyotsana.jpg",
+      "lines": [
+        "Ms. Jyotsna"
+      ]
+    },
+    {
+      "id": "tgt1-075",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Divya.jpg",
+      "lines": [
+        "Ms. Divya"
+      ]
+    },
+    {
+      "id": "tgt1-076",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Jyoti%20Yadav.jpg",
+      "lines": [
+        "Ms. Jyoti Yadav"
+      ]
+    },
+    {
+      "id": "tgt1-077",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Rashi.jpg",
+      "lines": [
+        "Ms. Rashi"
+      ]
+    },
+    {
+      "id": "tgt1-078",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Nisha.jpg",
+      "lines": [
+        "Ms. Nisha"
+      ]
+    },
+    {
+      "id": "tgt1-079",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Neeti%20Gaur.jpg",
+      "lines": [
+        "Ms. Neeti Gaur"
+      ]
+    },
+    {
+      "id": "tgt1-080",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Neetu.jpg",
+      "lines": [
+        "Ms. Neetu"
+      ]
+    },
+    {
+      "id": "tgt1-081",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Komal.jpg",
+      "lines": [
+        "Ms. Komal"
+      ]
+    },
+    {
+      "id": "tgt1-082",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Indu%20Kaushik.jpg",
+      "lines": [
+        "Ms. Indu Kaushik"
+      ]
+    },
+    {
+      "id": "tgt1-083",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Chunamani%20Paliwal.jpg",
+      "lines": [
+        "Ms. Mani"
+      ]
+    },
+    {
+      "id": "tgt1-084",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Nisha%20Khanna.jpg",
+      "lines": [
+        "Ms. Nisha Khanna"
+      ]
+    },
+    {
+      "id": "tgt1-085",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Saroj.jpg",
+      "lines": [
+        "Ms. Saroj"
+      ]
+    },
+    {
+      "id": "tgt1-086",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/Ms_%20Ankita%20Kumari.jpeg",
+      "lines": [
+        "Ms. Ankita Kumari"
+      ]
+    },
+    {
+      "id": "tgt1-087",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Vandana%20Sharma.jpg",
+      "lines": [
+        "Ms. Vandana"
+      ]
+    },
+    {
+      "id": "tgt1-088",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Mamta%20Beri.jpg",
+      "lines": [
+        "Ms. Mamta"
+      ]
+    },
+    {
+      "id": "tgt1-089",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Maninder%20Kaur.jpg",
+      "lines": [
+        "Ms. Maninder"
+      ]
+    },
+    {
+      "id": "tgt1-090",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/Ms_%20Shipra.png",
+      "lines": [
+        "Ms. Shipra"
+      ]
+    },
+    {
+      "id": "tgt1-091",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Operator%20%26%20Other/TGT_Operator_Surender_Kumar.jpg",
+      "lines": [
+        "Mr. Surender Kumar"
+      ]
+    },
+    {
+      "id": "tgt1-092",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Library/TGT_Librarian%20Jyoti.jpg",
+      "lines": [
+        "Ms. Jyoti"
+      ]
+    },
+    {
+      "id": "tgt1-093",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Medical/TGT1_Medical_Deepti.jpg",
+      "lines": [
+        "Ms. Deepti"
+      ]
+    },
+    {
+      "id": "tgt1-094",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Rajan%20Football%20Coach.jpg",
+      "lines": [
+        "Mr. Rajan Football Coach"
+      ]
+    },
+    {
+      "id": "tgt1-095",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Vijayshree%20Yoga%20Coach.jpeg",
+      "lines": [
+        "Ms. Vijayshree Yoga Teacher"
+      ]
+    },
+    {
+      "id": "tgt1-096",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Vishwa%20Deepak%20Kumar%20Band%20Instructor.jpg",
+      "lines": [
+        "Mr. Vishwa",
+        "Deepak Kumar Band Instructor"
+      ]
+    },
+    {
+      "id": "tgt1-097",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Satish%20Skating%20Coach.jpg",
+      "lines": [
+        "Mr. Satish Skating Coach"
+      ]
+    },
+    {
+      "id": "tgt1-098",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Lalita%20Yoga%20Coach.jpg",
+      "lines": [
+        "Ms. Lalita Yoga Coach"
+      ]
+    },
+    {
+      "id": "tgt1-099",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Amandeep.jpeg",
+      "lines": [
+        "Mr. Aman Basketball Coach"
+      ]
+    },
+    {
+      "id": "tgt1-100",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Harsh%20NCC%2C%20Athletics%20Coach.jpg",
+      "lines": [
+        "Mr. Harsh NCC, Athletics Coach"
+      ]
+    },
+    {
+      "id": "tgt1-101",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Sunil%20Dance.jpg",
+      "lines": [
+        "Mr. Sunil Dance Teacher"
+      ]
+    },
+    {
+      "id": "tgt1-102",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Bimal%20Dance.jpg",
+      "lines": [
+        "Mr. Bimal Dance Teacher"
+      ]
+    },
+    {
+      "id": "tgt1-103",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Ajit%20Music.jpg",
+      "lines": [
+        "Mr. Ajit Music Teacher"
+      ]
+    },
+    {
+      "id": "tgt1-104",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Sanjay%20Music.jpg",
+      "lines": [
+        "Mr. Sanjay Rana Music Teacher"
+      ]
+    },
+    {
+      "id": "tgt1-105",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Arti%20Fine%20art.jpg",
+      "lines": [
+        "Ms. Arti Fine Arts"
+      ]
+    },
+    {
+      "id": "tgt1-106",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Kamal%20Fine%20Art.jpeg",
+      "lines": [
+        "Mr. Kamal Fine Arts"
+      ]
+    },
+    {
+      "id": "tgt1-107",
+      "category": "tgt1",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/Mr_%20Rohit%20Dance%20Teacher.jpeg",
+      "lines": [
+        "Mr. Rohit Dance Teacher"
+      ]
+    }
+  ],
+  "primaryWing": [
+    {
+      "id": "prt-001",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Anupama%20sharma(1).jpeg",
+      "lines": [
+        "Ms. Anupama Sharma Head (Primary Wing)"
+      ]
+    },
+    {
+      "id": "prt-002",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Sunita%20Yadav.jpeg",
+      "lines": [
+        "Ms. Sunita Yadav Exam Co-ordinator"
+      ]
+    },
+    {
+      "id": "prt-003",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Aakanksha%20Nigam.jpeg",
+      "lines": [
+        "Ms. Aakanksha Nigam Activity Co-ordinator"
+      ]
+    },
+    {
+      "id": "prt-004",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/akshita.jpeg",
+      "lines": [
+        "Ms. Akshita Sharma Academic Incharge"
+      ]
+    },
+    {
+      "id": "prt-005",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng11.png",
+      "lines": [
+        "Ms. Manisha - HOD"
+      ]
+    },
+    {
+      "id": "prt-006",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng8.png",
+      "lines": [
+        "Ms. Jyoti Dixit"
+      ]
+    },
+    {
+      "id": "prt-007",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng2.png",
+      "lines": [
+        "Ms. Babita Yadav - HOD"
+      ]
+    },
+    {
+      "id": "prt-008",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/2(2).jpg",
+      "lines": [
+        "Ms. Priyanka Yadav"
+      ]
+    },
+    {
+      "id": "prt-009",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng1.png",
+      "lines": [
+        "Ms. Anju Chauhan"
+      ]
+    },
+    {
+      "id": "prt-010",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng6.png",
+      "lines": [
+        "Ms. Nikita Dulvy"
+      ]
+    },
+    {
+      "id": "prt-011",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/55.jpg",
+      "lines": [
+        "Ms. Dimple Rana Dept. ELE"
+      ]
+    },
+    {
+      "id": "prt-012",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/prabhjeet.jpg",
+      "lines": [
+        "Ms. Prabjeet Dept. ELE"
+      ]
+    },
+    {
+      "id": "prt-013",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng3.png",
+      "lines": [
+        "Ms. Priyanka Chaubey"
+      ]
+    },
+    {
+      "id": "prt-014",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/reema.jpg",
+      "lines": [
+        "Ms. Reema Gupta Dept. English"
+      ]
+    },
+    {
+      "id": "prt-015",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng4.png",
+      "lines": [
+        "Ms. Richa Mishra"
+      ]
+    },
+    {
+      "id": "prt-016",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng7.png",
+      "lines": [
+        "Ms. Geetanjali Sharma"
+      ]
+    },
+    {
+      "id": "prt-017",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/mukul.jpeg",
+      "lines": [
+        "Mr. Mukul",
+        "Public Speaking Facilitator"
+      ]
+    },
+    {
+      "id": "prt-018",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng12.png",
+      "lines": [
+        "Ms. Mahima"
+      ]
+    },
+    {
+      "id": "prt-019",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/Hindi/Ms_%20Anil%20Yadav.jpeg",
+      "lines": [
+        "Ms. Anil Yadav Dept. Hindi"
+      ]
+    },
+    {
+      "id": "prt-020",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind6.png",
+      "lines": [
+        "Ms. Sapna Tyagi - HOD"
+      ]
+    },
+    {
+      "id": "prt-021",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind3.png",
+      "lines": [
+        "Ms. Meenakshi Sahay"
+      ]
+    },
+    {
+      "id": "prt-022",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_21_17.jpeg",
+      "lines": [
+        "Ms. Chitra Rekha Singh Dept. Hindi"
+      ]
+    },
+    {
+      "id": "prt-023",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/WhatsApp%20Image%202023-05-09%20at%2013_47_46.jpeg",
+      "lines": [
+        "Ms.Kanu Dept.Hindi"
+      ]
+    },
+    {
+      "id": "prt-024",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_22_16.jpeg",
+      "lines": [
+        "Ms. Mithlesh Vats Dept. Hindi"
+      ]
+    },
+    {
+      "id": "prt-025",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind4.png",
+      "lines": [
+        "Ms. Pooja Mahajan"
+      ]
+    },
+    {
+      "id": "prt-026",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind5.png",
+      "lines": [
+        "Ms. Poonam Devi"
+      ]
+    },
+    {
+      "id": "prt-027",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind7.png",
+      "lines": [
+        "Ms. Savita"
+      ]
+    },
+    {
+      "id": "prt-028",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind8.png",
+      "lines": [
+        "Ms. Manjeet"
+      ]
+    },
+    {
+      "id": "prt-029",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-28%20at%2008_14_50.jpeg",
+      "lines": [
+        "Ms.Mona Yadav Prt. Hindi"
+      ]
+    },
+    {
+      "id": "prt-030",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-28%20at%2008_15_38.jpeg",
+      "lines": [
+        "Ms. Archana Gupta Dept. Hindi"
+      ]
+    },
+    {
+      "id": "prt-031",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind9.png",
+      "lines": [
+        "Ms. Munesh"
+      ]
+    },
+    {
+      "id": "prt-032",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind10.JPG",
+      "lines": [
+        "Ms. Asha"
+      ]
+    },
+    {
+      "id": "prt-033",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/bharti%20rani.jpeg",
+      "lines": [
+        "Ms. Bharti Rani"
+      ]
+    },
+    {
+      "id": "prt-034",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-28%20at%2008_13_53.jpeg",
+      "lines": [
+        "Ms.Manorama Yadav Dept. Hindi"
+      ]
+    },
+    {
+      "id": "prt-035",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math5.png",
+      "lines": [
+        "Ms. Kanta - HOD"
+      ]
+    },
+    {
+      "id": "prt-036",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Ruchi(1).jpg",
+      "lines": [
+        "Ms. Ruchi Rustagi"
+      ]
+    },
+    {
+      "id": "prt-037",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math1.png",
+      "lines": [
+        "Ms. Bharti Sharma"
+      ]
+    },
+    {
+      "id": "prt-038",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math4.png",
+      "lines": [
+        "Ms Richa Shukla"
+      ]
+    },
+    {
+      "id": "prt-039",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_26_58.jpeg",
+      "lines": [
+        "Ms. Neetu Arya Dept. Reasoning"
+      ]
+    },
+    {
+      "id": "prt-040",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_25_54.jpeg",
+      "lines": [
+        "Ms. Nisha Gupta Dept. Maths"
+      ]
+    },
+    {
+      "id": "prt-041",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math9.png",
+      "lines": [
+        "Ms. Neha Chaudhary"
+      ]
+    },
+    {
+      "id": "prt-042",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math10.png",
+      "lines": [
+        "Ms. Manita"
+      ]
+    },
+    {
+      "id": "prt-043",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math11.png",
+      "lines": [
+        "Ms. Madhuri"
+      ]
+    },
+    {
+      "id": "prt-044",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Ms%20Gopika%20rps%20.jpeg",
+      "lines": [
+        "Ms. Gopika"
+      ]
+    },
+    {
+      "id": "prt-045",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math2.png",
+      "lines": [
+        "Ms. Preeti Khurana Reasoning"
+      ]
+    },
+    {
+      "id": "prt-046",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Ankita%20yadav.jpeg",
+      "lines": [
+        "Ms. Ankita Yadav"
+      ]
+    },
+    {
+      "id": "prt-047",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci3.png",
+      "lines": [
+        "Ms. Renu - HOD"
+      ]
+    },
+    {
+      "id": "prt-048",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci2.png",
+      "lines": [
+        "Ms. Preeti Gupta"
+      ]
+    },
+    {
+      "id": "prt-049",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci1.png",
+      "lines": [
+        "Ms. Ankita Sinha"
+      ]
+    },
+    {
+      "id": "prt-050",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/7.jpg",
+      "lines": [
+        "Ms.",
+        "Gupta Dept. Science"
+      ]
+    },
+    {
+      "id": "prt-051",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_17_37.jpeg",
+      "lines": [
+        "Ms. Parul Sehgal Dept. Science"
+      ]
+    },
+    {
+      "id": "prt-052",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_22_55.jpeg",
+      "lines": [
+        "Ms. Swati Saxena Dept. Science"
+      ]
+    },
+    {
+      "id": "prt-053",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci6.png",
+      "lines": [
+        "Ms. Sharmila Yadav"
+      ]
+    },
+    {
+      "id": "prt-054",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Anuradha-PRT-Science.jpg",
+      "lines": [
+        "Ms. Anuradha Dept. Science"
+      ]
+    },
+    {
+      "id": "prt-055",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci7.png",
+      "lines": [
+        "Ms. Meenu Thakur"
+      ]
+    },
+    {
+      "id": "prt-056",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci8.png",
+      "lines": [
+        "Ms Kavita"
+      ]
+    },
+    {
+      "id": "prt-057",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci9.png",
+      "lines": [
+        "Ms. Sarvjeet"
+      ]
+    },
+    {
+      "id": "prt-058",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci10.png",
+      "lines": [
+        "Ms. Deepanshu"
+      ]
+    },
+    {
+      "id": "prt-059",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci11.png",
+      "lines": [
+        "Ms. Jyoti Yadav"
+      ]
+    },
+    {
+      "id": "prt-060",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/ganga%20shri.jpeg",
+      "lines": [
+        "Ms. Ganga Rishi Sharma"
+      ]
+    },
+    {
+      "id": "prt-061",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social7.png",
+      "lines": [
+        "Ms. Raveena - HOD"
+      ]
+    },
+    {
+      "id": "prt-062",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social5.png",
+      "lines": [
+        "Ms. Shobna Rawat"
+      ]
+    },
+    {
+      "id": "prt-063",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/7(2).jpg",
+      "lines": [
+        "Ms. Jyoti Yadav"
+      ]
+    },
+    {
+      "id": "prt-064",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social9.png",
+      "lines": [
+        "Ms. Neeta Yadav"
+      ]
+    },
+    {
+      "id": "prt-065",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social8.png",
+      "lines": [
+        "Ms. Pratima Sharma"
+      ]
+    },
+    {
+      "id": "prt-066",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social6.png",
+      "lines": [
+        "Ms. Ritu Jain"
+      ]
+    },
+    {
+      "id": "prt-067",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/WhatsApp%20Image%202023-05-09%20at%2013_47_46.jpeg",
+      "lines": [
+        "Ms.Kanu Dept.Arts"
+      ]
+    },
+    {
+      "id": "prt-068",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social3.png",
+      "lines": [
+        "Ms. Sunita Soni"
+      ]
+    },
+    {
+      "id": "prt-069",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social1.png",
+      "lines": [
+        "Ms. Sushma"
+      ]
+    },
+    {
+      "id": "prt-070",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/comp2.png",
+      "lines": [
+        "Ms. Deepika Sankhla Computer"
+      ]
+    },
+    {
+      "id": "prt-071",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/it12.png",
+      "lines": [
+        "Ms. Pooja Computer"
+      ]
+    },
+    {
+      "id": "prt-072",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/radhika.jpeg",
+      "lines": [
+        "Ms. Radhika Computer"
+      ]
+    },
+    {
+      "id": "prt-073",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/mrketan.JPG",
+      "lines": [
+        "Mr. Ketan Japanese"
+      ]
+    },
+    {
+      "id": "prt-074",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/3(2).jpg",
+      "lines": [
+        "Ms. Prem Yoga Instructor"
+      ]
+    },
+    {
+      "id": "prt-075",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/1(2).jpg",
+      "lines": [
+        "Ms. Anju Pal Dance"
+      ]
+    },
+    {
+      "id": "prt-076",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/games2.png",
+      "lines": [
+        "Mr. Mahesh Verma Music"
+      ]
+    },
+    {
+      "id": "prt-077",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Sunil-Kumar-karate.jpg",
+      "lines": [
+        "Mr. Sunil Kumar Dept. Sports (Karate)"
+      ]
+    },
+    {
+      "id": "prt-078",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/WhatsApp%20Image%202023-04-27%20at%2011_49_47.jpeg",
+      "lines": [
+        "Mr.Nidhi Dept. Sports",
+        "KG-II"
+      ]
+    },
+    {
+      "id": "prt-079",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/games3.png",
+      "lines": [
+        "Ms. Pooja Art"
+      ]
+    },
+    {
+      "id": "prt-080",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/game4.png",
+      "lines": [
+        "Ms. Poorvi Music"
+      ]
+    },
+    {
+      "id": "prt-081",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/game5.png",
+      "lines": [
+        "Mr Tod Singh Skates"
+      ]
+    },
+    {
+      "id": "prt-082",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/chandrakamt_musioc.jpg",
+      "lines": [
+        "Mr.Chandrakant Dept. Music"
+      ]
+    },
+    {
+      "id": "prt-083",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/35.jpg",
+      "lines": [
+        "Ms. Priyanka Rathi Dept. Art"
+      ]
+    },
+    {
+      "id": "prt-084",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-20%20at%2008_27_13.jpeg",
+      "lines": [
+        "Ms.Nitika Arora Dept. Art and Craft"
+      ]
+    },
+    {
+      "id": "prt-085",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-20%20at%2008_24_45.jpeg",
+      "lines": [
+        "Mr. Mukesh Dept.Skating"
+      ]
+    },
+    {
+      "id": "prt-086",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/rahul.jpeg",
+      "lines": [
+        "Mr. Rahul Chess Coach"
+      ]
+    },
+    {
+      "id": "prt-087",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/5(2).jpg",
+      "lines": [
+        "Ms. Shailja Archery Coach"
+      ]
+    },
+    {
+      "id": "prt-088",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/4(2).jpg",
+      "lines": [
+        "Ms. Monika Dance"
+      ]
+    },
+    {
+      "id": "prt-089",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Devansh.jpeg",
+      "lines": [
+        "Ms. Devansh Badminton Coach"
+      ]
+    },
+    {
+      "id": "prt-090",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/games10.png",
+      "lines": [
+        "Mr. Rajesh Archery Coach"
+      ]
+    },
+    {
+      "id": "prt-091",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-11%20at%2010_40_22.jpeg",
+      "lines": [
+        "Mr.Guorav Dept. Dance Teacher"
+      ]
+    },
+    {
+      "id": "prt-092",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-20%20at%2008_24_15.jpeg",
+      "lines": [
+        "Ms.Nisha Sethia Dept. Abacus"
+      ]
+    },
+    {
+      "id": "prt-093",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-05-04%20at%2008_29_49.jpeg",
+      "lines": [
+        "Mr. Shubham Dept. Dance Teacher"
+      ]
+    },
+    {
+      "id": "prt-094",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/grade(III-V)/WhatsApp%20Image%202023-04-20%20at%2008_23_58.jpeg",
+      "lines": [
+        "Mr. Ranveer Dept. Chess"
+      ]
+    },
+    {
+      "id": "prt-095",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/WhatsApp%20Image%202023-04-25%20at%2011_44_29.jpeg",
+      "lines": [
+        "Ms.Pallavi Dheeraj Gondil Dept. Yoga Teacher"
+      ]
+    },
+    {
+      "id": "prt-096",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/gk1.png",
+      "lines": [
+        "Ms. Neelam Soni G.K"
+      ]
+    },
+    {
+      "id": "prt-097",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Banalata.jpeg",
+      "lines": [
+        "Ms. Banalata Abacus"
+      ]
+    },
+    {
+      "id": "prt-098",
+      "category": "primaryWing",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Mr%20Vishal%20Computer%20Operator(1).JPG",
+      "lines": [
+        "Mr. Vishal"
+      ]
+    }
+  ]
+}

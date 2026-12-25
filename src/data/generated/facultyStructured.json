@@ -1,0 +1,3212 @@
+{
+  "academicHeads": [
+    {
+      "id": "head-001",
+      "name": "Mr. Pankaj Kumar",
+      "subject": "Academic Leadership",
+      "designation": "Head (Foundation Sections)",
+      "qualification": null,
+      "wingId": "heads",
+      "wingTitle": "Academic Heads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Pankaj_PGT.png"
+    },
+    {
+      "id": "head-002",
+      "name": "Mr. Sandeep Yadav",
+      "subject": "Academic Leadership",
+      "designation": "Head (Secondary Wing)",
+      "qualification": null,
+      "wingId": "heads",
+      "wingTitle": "Academic Heads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sandeep_TGT2.jpg"
+    },
+    {
+      "id": "head-003",
+      "name": "Ms. Varsha Kundu",
+      "subject": "Academic Leadership",
+      "designation": "Head (Middle Wing)",
+      "qualification": null,
+      "wingId": "heads",
+      "wingTitle": "Academic Heads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Varsha_TGT1.jpg"
+    },
+    {
+      "id": "head-004",
+      "name": "Ms. Anupama Sharma",
+      "subject": "Academic Leadership",
+      "designation": "Head (Primary Wing)",
+      "qualification": null,
+      "wingId": "heads",
+      "wingTitle": "Academic Heads",
+      "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Anupama%20sharma(1).jpeg"
+    }
+  ],
+  "subjectExperts": {
+    "id": "experts",
+    "title": "Subject Experts (Foundation & Competitive)",
+    "shortLabel": "Subject Experts",
+    "totalRecords": 12,
+    "groups": [
+      {
+        "id": "experts-senior-secondary-wing-head",
+        "subject": "Senior Secondary Wing Head",
+        "teachers": [
+          {
+            "id": "experts-senior-secondary-wing-head-01",
+            "name": "Mr. Pankaj Kumar",
+            "subject": "Senior Secondary Wing Head",
+            "designation": "Physics Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/PankajSaini_WingHeadPGT_PhysicsExpert.jpg"
+          }
+        ]
+      },
+      {
+        "id": "experts-physics-expert",
+        "subject": "Physics Expert",
+        "teachers": [
+          {
+            "id": "experts-physics-expert-01",
+            "name": "Mr. Lakshman Jangid",
+            "subject": "Physics Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/LakshmanJangid_PhysicsExpert.jpg"
+          },
+          {
+            "id": "experts-physics-expert-02",
+            "name": "Mr. Raju",
+            "subject": "Physics Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Raju_PhysicsExpert.jpg"
+          },
+          {
+            "id": "experts-physics-expert-03",
+            "name": "Ms. Sakshi",
+            "subject": "Physics Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Sakshi_PhysicsExpert.jpg"
+          }
+        ]
+      },
+      {
+        "id": "experts-chemistry-expert",
+        "subject": "Chemistry Expert",
+        "teachers": [
+          {
+            "id": "experts-chemistry-expert-01",
+            "name": "Mr. Manoj Kumar Swami",
+            "subject": "Chemistry Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/ManojKumarSwami_ChemistryExpert.jpg"
+          },
+          {
+            "id": "experts-chemistry-expert-02",
+            "name": "Mr. Manoj Parmar",
+            "subject": "Chemistry Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/ManojParmar_ChemistryExpert.jpg"
+          },
+          {
+            "id": "experts-chemistry-expert-03",
+            "name": "Mr. Vikram Singh",
+            "subject": "Chemistry Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/VikramSingh_ChemistryExpert.jpg"
+          },
+          {
+            "id": "experts-chemistry-expert-04",
+            "name": "Mr. Abhishek",
+            "subject": "Chemistry Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Abhishek_ChemistryExpert.jpg"
+          }
+        ]
+      },
+      {
+        "id": "experts-botany-expert",
+        "subject": "Botany Expert",
+        "teachers": [
+          {
+            "id": "experts-botany-expert-01",
+            "name": "Mr. Nitin Kumar",
+            "subject": "Botany Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Nitin_BotonyExpert.jpg"
+          }
+        ]
+      },
+      {
+        "id": "experts-zoology-expert",
+        "subject": "Zoology Expert",
+        "teachers": [
+          {
+            "id": "experts-zoology-expert-01",
+            "name": "Mr. Junaid Alam",
+            "subject": "Zoology Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/JunaidAlam_ZoologyExpert.jpg"
+          }
+        ]
+      },
+      {
+        "id": "experts-mathematics-expert",
+        "subject": "Mathematics Expert",
+        "teachers": [
+          {
+            "id": "experts-mathematics-expert-01",
+            "name": "Mr. Ankur",
+            "subject": "Mathematics Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Ankur_MathsExpert.jpg"
+          },
+          {
+            "id": "experts-mathematics-expert-02",
+            "name": "Mr. Manish",
+            "subject": "Mathematics Expert",
+            "designation": "Subject Expert",
+            "qualification": null,
+            "wingId": "experts",
+            "wingTitle": "Subject Experts (Foundation & Competitive)",
+            "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/Manish_MathsExpert.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "wings": [
+    {
+      "id": "pgt",
+      "title": "Post Graduate Teachers (PGT)",
+      "shortLabel": "PGT",
+      "totalRecords": 41,
+      "groups": [
+        {
+          "id": "pgt-vice-principal-business-studies",
+          "subject": "Vice-Principal & Business Studies",
+          "teachers": [
+            {
+              "id": "pgt-vice-principal-business-studies-01",
+              "name": "Mr. Parminder",
+              "subject": "Vice-Principal & Business Studies",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Parminder_BStPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-senior-secondary-wing-head",
+          "subject": "Senior Secondary Wing Head",
+          "teachers": [
+            {
+              "id": "pgt-senior-secondary-wing-head-01",
+              "name": "Mr. Pankaj Kumar",
+              "subject": "Senior Secondary Wing Head",
+              "designation": "Physics Expert",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/PankajSaini_WingHeadPGT_PhysicsExpert.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-accountancy",
+          "subject": "Accountancy",
+          "teachers": [
+            {
+              "id": "pgt-accountancy-01",
+              "name": "Mr. C.P. Sharma",
+              "subject": "Accountancy",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/CPSharma_AccountancyPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-business-studies",
+          "subject": "Business Studies",
+          "teachers": [
+            {
+              "id": "pgt-business-studies-01",
+              "name": "Ms. Shubham Rao",
+              "subject": "Business Studies",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Shubham_Rao_Business_Studies.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-biology",
+          "subject": "Biology",
+          "teachers": [
+            {
+              "id": "pgt-biology-01",
+              "name": "Ms. Anu Kumari",
+              "subject": "Biology",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/AnuKumari_BiologyPGT.jpg"
+            },
+            {
+              "id": "pgt-biology-02",
+              "name": "Ms. Sangeeta Rohilla",
+              "subject": "Biology",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/SangeetaRohilla_BiologyPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-computer-science",
+          "subject": "Computer Science",
+          "teachers": [
+            {
+              "id": "pgt-computer-science-01",
+              "name": "Ms. Vijayalakshmi A",
+              "subject": "Computer Science",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/VijayalakshmiA_ComputerSciencePGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-chemistry",
+          "subject": "Chemistry",
+          "teachers": [
+            {
+              "id": "pgt-chemistry-01",
+              "name": "Mr. Parveen",
+              "subject": "Chemistry",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Parveen_ChemistryPGT.jpg"
+            },
+            {
+              "id": "pgt-chemistry-02",
+              "name": "Rohini Bindal",
+              "subject": "Chemistry",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohiniBindal_ChemistryPGT.jpg"
+            },
+            {
+              "id": "pgt-chemistry-03",
+              "name": "Mr. Rohit Thakur",
+              "subject": "Chemistry",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohitThakur_ChemistryPGT.jpg"
+            },
+            {
+              "id": "pgt-chemistry-04",
+              "name": "Mr. Sandeep",
+              "subject": "Chemistry",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Sandeep_ChemistryPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-economics",
+          "subject": "Economics",
+          "teachers": [
+            {
+              "id": "pgt-economics-01",
+              "name": "Ms. Heena Khurana",
+              "subject": "Economics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/HeenaKhurana_EcoPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-english",
+          "subject": "English",
+          "teachers": [
+            {
+              "id": "pgt-english-01",
+              "name": "Mr. Anurag",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Anurag_EnglishPGT.JPG"
+            },
+            {
+              "id": "pgt-english-02",
+              "name": "Ms. Garima Sahajwalla",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/GarimaSahajwalla_EnglishPGT.jpg"
+            },
+            {
+              "id": "pgt-english-03",
+              "name": "Ms. Moumita Sadhu",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/SubjectExpert/MoumitaSadhu_EnglishExpert.jpg"
+            },
+            {
+              "id": "pgt-english-04",
+              "name": "Ms. Pooja Moudgil",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/PoojaMoudgil_EnglishPGT.jpg"
+            },
+            {
+              "id": "pgt-english-05",
+              "name": "Ms. Shalu",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Shalu_EnglishPGT.jpg"
+            },
+            {
+              "id": "pgt-english-06",
+              "name": "Ms. Vinay",
+              "subject": "English",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Vinay_EnglishPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-fine-arts",
+          "subject": "Fine Arts",
+          "teachers": [
+            {
+              "id": "pgt-fine-arts-01",
+              "name": "Mr. Dilbag Singh",
+              "subject": "Fine Arts",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/DilbagSingh_FineArtsPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-geography",
+          "subject": "Geography",
+          "teachers": [
+            {
+              "id": "pgt-geography-01",
+              "name": "Mr. Rohit Jangra",
+              "subject": "Geography",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RohitJangra_GeographyPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-hindi",
+          "subject": "Hindi",
+          "teachers": [
+            {
+              "id": "pgt-hindi-01",
+              "name": "Ms. Anju",
+              "subject": "Hindi",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Anju_HindiPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-history",
+          "subject": "History",
+          "teachers": [
+            {
+              "id": "pgt-history-01",
+              "name": "Mr. Sudhir Sharma",
+              "subject": "History",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/SudhirSharma_HistoryPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-mathematics",
+          "subject": "Mathematics",
+          "teachers": [
+            {
+              "id": "pgt-mathematics-01",
+              "name": "Mr. Balkesh Bhardwaj",
+              "subject": "Mathematics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Balkesh_MathsPGT.jpg"
+            },
+            {
+              "id": "pgt-mathematics-02",
+              "name": "Mr. Chetan Yadav",
+              "subject": "Mathematics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Chetan_MathematicsPGT.jpg"
+            },
+            {
+              "id": "pgt-mathematics-03",
+              "name": "Mr. Joginder Deswal",
+              "subject": "Mathematics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/JoginderDeswal_MathsPGT.jpg"
+            },
+            {
+              "id": "pgt-mathematics-04",
+              "name": "Mr. Mayank",
+              "subject": "Mathematics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Mayank_MathsPGT.jpg"
+            },
+            {
+              "id": "pgt-mathematics-05",
+              "name": "Mr. Nitin Sharma",
+              "subject": "Mathematics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/NitinSharma_MathsPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-music",
+          "subject": "Music",
+          "teachers": [
+            {
+              "id": "pgt-music-01",
+              "name": "Ms. Laxmi Kanta",
+              "subject": "Music",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/LaxmiKanta_MusicPGT.jpg"
+            },
+            {
+              "id": "pgt-music-02",
+              "name": "Mr. Rajender",
+              "subject": "Music",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Rajender_MusicPGT.png"
+            },
+            {
+              "id": "pgt-music-03",
+              "name": "Mr. Salim",
+              "subject": "Music",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Salim_MusicPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-physical-education-ncc",
+          "subject": "Physical Education & NCC",
+          "teachers": [
+            {
+              "id": "pgt-physical-education-ncc-01",
+              "name": "Mr. Ritesh Kumar",
+              "subject": "Physical Education & NCC",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/RiteshKumar_NCC_PGT.jpg"
+            },
+            {
+              "id": "pgt-physical-education-ncc-02",
+              "name": "Mr. Deepak Yadav",
+              "subject": "Physical Education & NCC",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/DeepakYadav_PhyEduPGT.jpg"
+            },
+            {
+              "id": "pgt-physical-education-ncc-03",
+              "name": "Mr. Rupesh",
+              "subject": "Physical Education & NCC",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Rupesh_PhyEduPGT.jpg"
+            },
+            {
+              "id": "pgt-physical-education-ncc-04",
+              "name": "Mr. Updesh Chauhan",
+              "subject": "Physical Education & NCC",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/UpdeshChauhan_PhyEduPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-physics",
+          "subject": "Physics",
+          "teachers": [
+            {
+              "id": "pgt-physics-01",
+              "name": "Mr. Ankit",
+              "subject": "Physics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/pgt/Ankit_PhysicsPGT.jpg"
+            },
+            {
+              "id": "pgt-physics-02",
+              "name": "Mr. Ashish",
+              "subject": "Physics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Ashish_MathsPGT.jpg"
+            },
+            {
+              "id": "pgt-physics-03",
+              "name": "Mr. Sumit",
+              "subject": "Physics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Sumit_PhysicsPGT.jpg"
+            },
+            {
+              "id": "pgt-physics-04",
+              "name": "Mr. Vikas Jha",
+              "subject": "Physics",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/VikasJha_PhysicsPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-political-science",
+          "subject": "Political Science",
+          "teachers": [
+            {
+              "id": "pgt-political-science-01",
+              "name": "Ms. Jyoti Malik",
+              "subject": "Political Science",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/JyotiMalik_PolScPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-psychology",
+          "subject": "Psychology",
+          "teachers": [
+            {
+              "id": "pgt-psychology-01",
+              "name": "Mr. Nitin",
+              "subject": "Psychology",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Nitin_PsychologyPGT.jpg"
+            }
+          ]
+        },
+        {
+          "id": "pgt-social-science",
+          "subject": "Social Science",
+          "teachers": [
+            {
+              "id": "pgt-social-science-01",
+              "name": "Mr. Akshay",
+              "subject": "Social Science",
+              "designation": "PGT Faculty",
+              "qualification": null,
+              "wingId": "pgt",
+              "wingTitle": "Post Graduate Teachers (PGT)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/PGT/Akshay_SocialSciencePGT.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tgt2",
+      "title": "Trained Graduate Level-II (Grades IX–X)",
+      "shortLabel": "TGT-II",
+      "totalRecords": 63,
+      "groups": [
+        {
+          "id": "tgt2-senior-wing-head",
+          "subject": "Senior Wing Head",
+          "teachers": [
+            {
+              "id": "tgt2-senior-wing-head-01",
+              "name": "Mr. Sandeep Yadav",
+              "subject": "Senior Wing Head",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sandeep_TGT2.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-academic-in-charges",
+          "subject": "Academic In-Charges",
+          "teachers": [
+            {
+              "id": "tgt2-academic-in-charges-01",
+              "name": "Ms. Nimisha Chauhan",
+              "subject": "Academic In-Charges",
+              "designation": "Academic In-Charge, Grade X",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Chemistry_NimishaChauhan.jpg"
+            },
+            {
+              "id": "tgt2-academic-in-charges-02",
+              "name": "Mr. Sunil Dutt",
+              "subject": "Academic In-Charges",
+              "designation": "Academic In-Charge, Grade IX",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_SunilDutt.jpg"
+            },
+            {
+              "id": "tgt2-academic-in-charges-03",
+              "name": "Mr. Ravi Kumar",
+              "subject": "Academic In-Charges",
+              "designation": "Academic In-Charge, Grade IX-X Foundations",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Ravi%20Maths.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-head-of-the-departments",
+          "subject": "Head of the Departments",
+          "teachers": [
+            {
+              "id": "tgt2-head-of-the-departments-01",
+              "name": "Mr. Dushyant Arya",
+              "subject": "Head of the Departments",
+              "designation": "English",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_DushyantArya.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-02",
+              "name": "Mr. Munna Lal Shastri",
+              "subject": "Head of the Departments",
+              "designation": "Hindi & Sanskrit",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Hindi_MLS.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-03",
+              "name": "Ms. Latesh Singh",
+              "subject": "Head of the Departments",
+              "designation": "Maths",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_Latesh.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-04",
+              "name": "Mr. Parveen",
+              "subject": "Head of the Departments",
+              "designation": "Physics",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Parveen%20Physics.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-05",
+              "name": "Mr. Rajat",
+              "subject": "Head of the Departments",
+              "designation": "Chemistry",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Chem_Rajat.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-06",
+              "name": "Ms. Babita Dhavaria",
+              "subject": "Head of the Departments",
+              "designation": "Biology",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Babita%20Biology.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-07",
+              "name": "Ms. Poonam Yadav",
+              "subject": "Head of the Departments",
+              "designation": "Social Science",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_PoonamRao1.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-08",
+              "name": "Mr. Hariom Bhardwaj",
+              "subject": "Head of the Departments",
+              "designation": "Artificial Intelligence",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/hb1.jpg"
+            },
+            {
+              "id": "tgt2-head-of-the-departments-09",
+              "name": "Mr. Kanwar Shan",
+              "subject": "Head of the Departments",
+              "designation": "Physical Education",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Kanwar%20PTI.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-english",
+          "subject": "Department of English",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-english-01",
+              "name": "Mr. Dushyant Arya",
+              "subject": "Department of English",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_DushyantArya.jpg"
+            },
+            {
+              "id": "tgt2-department-of-english-02",
+              "name": "Mr. Paul Tirkey",
+              "subject": "Department of English",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Eng_PaulTirkey.jpg"
+            },
+            {
+              "id": "tgt2-department-of-english-03",
+              "name": "Ms. Seema Yadav",
+              "subject": "Department of English",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Seema%20English.JPG"
+            },
+            {
+              "id": "tgt2-department-of-english-04",
+              "name": "Ms. Avani Joshi",
+              "subject": "Department of English",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/English/TGT2_Eng_Avani_Joshi.jpg"
+            },
+            {
+              "id": "tgt2-department-of-english-05",
+              "name": "Mr. Naveen",
+              "subject": "Department of English",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-hindi-sanskrit",
+          "subject": "Department of Hindi & Sanskrit",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-01",
+              "name": "Ms. Sarita Rao",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sarita%20Hindi.jpg"
+            },
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-02",
+              "name": "Mr. Munna Lal Shastri",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Hindi_MLS.jpg"
+            },
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-03",
+              "name": "Mr. Vijay Kumar",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vijay%20Hindi.jpg"
+            },
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-04",
+              "name": "Ms. Sanju Sharma",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Sanju%20Hindi.JPG"
+            },
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-05",
+              "name": "Mr. Mukesh Verma",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Mukesh_Hindi.jpg"
+            },
+            {
+              "id": "tgt2-department-of-hindi-sanskrit-06",
+              "name": "Mr. Rajender Saini",
+              "subject": "Department of Hindi & Sanskrit",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-mathematics",
+          "subject": "Department of Mathematics",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-mathematics-01",
+              "name": "Mr. Sunil Dutt",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_SunilDutt.jpg"
+            },
+            {
+              "id": "tgt2-department-of-mathematics-02",
+              "name": "Ms. Latesh Singh",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Maths_Latesh.jpg"
+            },
+            {
+              "id": "tgt2-department-of-mathematics-03",
+              "name": "Mr. Durvesh",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Maths/TGT2_Maths_Durvesh.jpg"
+            },
+            {
+              "id": "tgt2-department-of-mathematics-04",
+              "name": "Mr. Ravi Kumar",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Ravi%20Maths.JPG"
+            },
+            {
+              "id": "tgt2-department-of-mathematics-05",
+              "name": "Mr. Deepak Sharma",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Deepak%20Maths.jpg"
+            },
+            {
+              "id": "tgt2-department-of-mathematics-06",
+              "name": "Mr. Saurabh Saini",
+              "subject": "Department of Mathematics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Maths/TGT2_Maths_Saurabh_Saini.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-physics",
+          "subject": "Physics",
+          "teachers": [
+            {
+              "id": "tgt2-physics-01",
+              "name": "Mr. Rajpal Rathi",
+              "subject": "Physics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Physics_RajpalRathi.jpg"
+            },
+            {
+              "id": "tgt2-physics-02",
+              "name": "Mr. Vikrant Bhardwaj",
+              "subject": "Physics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vikrant%20Physics.jpg"
+            },
+            {
+              "id": "tgt2-physics-03",
+              "name": "Mr. Parveen",
+              "subject": "Physics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Parveen%20Physics.jpg"
+            },
+            {
+              "id": "tgt2-physics-04",
+              "name": "Ms. Nisha Sharma",
+              "subject": "Physics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Nisha%20Physics.jpg"
+            },
+            {
+              "id": "tgt2-physics-05",
+              "name": "Mr. Amrendra Pratap Singh",
+              "subject": "Physics",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Phy_Amrendra_Pratap_Singh.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-chemistry",
+          "subject": "Chemistry",
+          "teachers": [
+            {
+              "id": "tgt2-chemistry-01",
+              "name": "Ms. Nimisha Chauhan",
+              "subject": "Chemistry",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Chemistry_NimishaChauhan.jpg"
+            },
+            {
+              "id": "tgt2-chemistry-02",
+              "name": "Ms. Kaberi Pal",
+              "subject": "Chemistry",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Bio_Kaberi_Pal.jpg"
+            },
+            {
+              "id": "tgt2-chemistry-03",
+              "name": "Mr. Rajat",
+              "subject": "Chemistry",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Chem_Rajat.jpg"
+            },
+            {
+              "id": "tgt2-chemistry-04",
+              "name": "Ms. Khushboo Yadav",
+              "subject": "Chemistry",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/TGT_Chem_KhushbooYadav.png"
+            },
+            {
+              "id": "tgt2-chemistry-05",
+              "name": "Ms. Nikita Rao",
+              "subject": "Chemistry",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/TGT_Chem_NikitaRao.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-biology",
+          "subject": "Biology",
+          "teachers": [
+            {
+              "id": "tgt2-biology-01",
+              "name": "Mr. Sunil Kaushik",
+              "subject": "Biology",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Biology_SunilKaushik.jpg"
+            },
+            {
+              "id": "tgt2-biology-02",
+              "name": "Ms. Ruchi Sharma",
+              "subject": "Biology",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Biology_RuchiSharma.jpg"
+            },
+            {
+              "id": "tgt2-biology-03",
+              "name": "Ms. Babita Dhavaria",
+              "subject": "Biology",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Babita%20Biology.jpg"
+            },
+            {
+              "id": "tgt2-biology-04",
+              "name": "Ms. Jyoti Sharma",
+              "subject": "Biology",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Science/TGT2_Bio_Jyoti_Sharma.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-social-science",
+          "subject": "Department of Social Science",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-social-science-01",
+              "name": "Ms. Poonam Rao",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_PoonamRao1.jpg"
+            },
+            {
+              "id": "tgt2-department-of-social-science-02",
+              "name": "Ms. Rekha Yadav",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/SST_RekhaYadav.jpg"
+            },
+            {
+              "id": "tgt2-department-of-social-science-03",
+              "name": "Ms. Bharti",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sst/TGT2_SSt_Bharti.jpg"
+            },
+            {
+              "id": "tgt2-department-of-social-science-04",
+              "name": "Ms. Meena Joshi",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sst/TGT2_SSt_Meena_Joshi.jpg"
+            },
+            {
+              "id": "tgt2-department-of-social-science-05",
+              "name": "Ms. Vijeyta Sharma",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vijeyta%20Ssc.jpg"
+            },
+            {
+              "id": "tgt2-department-of-social-science-06",
+              "name": "Ms. Simran",
+              "subject": "Department of Social Science",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-artificial-intelligence",
+          "subject": "Department of Artificial Intelligence",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-artificial-intelligence-01",
+              "name": "Mr. Hariom Bhardwaj",
+              "subject": "Department of Artificial Intelligence",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/hb1.jpg"
+            },
+            {
+              "id": "tgt2-department-of-artificial-intelligence-02",
+              "name": "Ms. Vijayalakshmi.A",
+              "subject": "Department of Artificial Intelligence",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/VijayLakshmi%20IT.jpg"
+            },
+            {
+              "id": "tgt2-department-of-artificial-intelligence-03",
+              "name": "Ms. Mansi Tyagi",
+              "subject": "Department of Artificial Intelligence",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Mansi%20IT.jpg"
+            },
+            {
+              "id": "tgt2-department-of-artificial-intelligence-04",
+              "name": "Ms. Vandana Shrivastava",
+              "subject": "Department of Artificial Intelligence",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Vandana%20IT.jpg"
+            },
+            {
+              "id": "tgt2-department-of-artificial-intelligence-05",
+              "name": "Mr. Narender Kumar",
+              "subject": "Department of Artificial Intelligence",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": ""
+            }
+          ]
+        },
+        {
+          "id": "tgt2-department-of-physical-education-sports",
+          "subject": "Department of Physical Education / Sports",
+          "teachers": [
+            {
+              "id": "tgt2-department-of-physical-education-sports-01",
+              "name": "Mr. Kanwar Shan",
+              "subject": "Department of Physical Education / Sports",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Kanwar%20PTI.jpg"
+            },
+            {
+              "id": "tgt2-department-of-physical-education-sports-02",
+              "name": "Ms. Diksha Negi",
+              "subject": "Department of Physical Education / Sports",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sports/TGT2_DPE_Diksha_Negi_NCC_Instructor.jpg"
+            },
+            {
+              "id": "tgt2-department-of-physical-education-sports-03",
+              "name": "Ms. Mamta Verma",
+              "subject": "Department of Physical Education / Sports",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Sports/TGT2_TT_Mamta%20Verma.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-activity-wellness",
+          "subject": "Activity & Wellness",
+          "teachers": [
+            {
+              "id": "tgt2-activity-wellness-01",
+              "name": "Dr. Rishipal Yogi",
+              "subject": "Activity & Wellness",
+              "designation": "Theatre",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Rishipal%20Theatre.jpg"
+            },
+            {
+              "id": "tgt2-activity-wellness-02",
+              "name": "Ms. Renu Upreti",
+              "subject": "Activity & Wellness",
+              "designation": "Counsellor",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Faculty_IX-X_2025/RenuUpreti_TGT_WN.png"
+            }
+          ]
+        },
+        {
+          "id": "tgt2-administration-assistant",
+          "subject": "Administration & Assistant",
+          "teachers": [
+            {
+              "id": "tgt2-administration-assistant-01",
+              "name": "Ms. Geeta Sawaria",
+              "subject": "Administration & Assistant",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty_IX-X/Asstt_GeetaSawaria.jpg"
+            },
+            {
+              "id": "tgt2-administration-assistant-02",
+              "name": "Mr. Rakesh Kumar",
+              "subject": "Administration & Assistant",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Operators/Rakesh_Kumar_Computer_Operator.jpg"
+            },
+            {
+              "id": "tgt2-administration-assistant-03",
+              "name": "Mr. Sonu Kumar",
+              "subject": "Administration & Assistant",
+              "designation": "TGT Faculty (Grades IX–X)",
+              "qualification": null,
+              "wingId": "tgt2",
+              "wingTitle": "Trained Graduate Level-II (Grades IX–X)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-2/TGT-2_2025/Operators/Sonu_Kumar_Computer_Operator.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tgt1",
+      "title": "Trained Graduate Level-I (Grades VI–VIII)",
+      "shortLabel": "TGT-I",
+      "totalRecords": 94,
+      "groups": [
+        {
+          "id": "tgt1-middle-wing-head",
+          "subject": "Middle Wing Head",
+          "teachers": [
+            {
+              "id": "tgt1-middle-wing-head-01",
+              "name": "Ms. Varsha Kundu",
+              "subject": "Middle Wing Head",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Varsha%20Kundu%20Middle%20Wing%20Head.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-editor-ids-coordinator",
+          "subject": "Editor & IDS Coordinator",
+          "teachers": [
+            {
+              "id": "tgt1-editor-ids-coordinator-01",
+              "name": "Ms. Sheetal Yadav",
+              "subject": "Editor & IDS Coordinator",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Sheetal%20Yadav%20Editor%20%26%20IDs%20Coordinator.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-coordinators-academic-in-charge",
+          "subject": "Coordinators & Academic In-Charge",
+          "teachers": [
+            {
+              "id": "tgt1-coordinators-academic-in-charge-01",
+              "name": "Ms. Monika",
+              "subject": "Coordinators & Academic In-Charge",
+              "designation": "Coordinator Grade VI",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Monika%20Attri%20Academic_In-Charge_VIII.jpg"
+            },
+            {
+              "id": "tgt1-coordinators-academic-in-charge-02",
+              "name": "Ms. Pooja Dhiman",
+              "subject": "Coordinators & Academic In-Charge",
+              "designation": "Coordinator Grade VIII",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Pooja%20Dhima%20Coordinator_VII.jpg"
+            },
+            {
+              "id": "tgt1-coordinators-academic-in-charge-03",
+              "name": "Ms. Shelly Gupta",
+              "subject": "Coordinators & Academic In-Charge",
+              "designation": "Academic In-Charge Grade VII",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Ms_%20Shally.jpeg"
+            },
+            {
+              "id": "tgt1-coordinators-academic-in-charge-04",
+              "name": "Mr. Yogesh Kumar",
+              "subject": "Coordinators & Academic In-Charge",
+              "designation": "Academic In-Charge (Scholars VI - VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Yogesh%20-%20AcademicIn-Charge%20Scholars.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-coordinator-in-charge",
+          "subject": "Coordinator & In-Charge",
+          "teachers": [
+            {
+              "id": "tgt1-coordinator-in-charge-01",
+              "name": "Ms. Salesh",
+              "subject": "Coordinator & In-Charge",
+              "designation": "Activity Coordinator (VI-VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Salesh%20ActivityCoordinator.jpg"
+            },
+            {
+              "id": "tgt1-coordinator-in-charge-02",
+              "name": "Ms. Priya Pandita",
+              "subject": "Coordinator & In-Charge",
+              "designation": "Exam In-Charge (VI-VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Heads/Ms%20Priya.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-hindi-department",
+          "subject": "Hindi Department",
+          "teachers": [
+            {
+              "id": "tgt1-hindi-department-01",
+              "name": "Ms. Sapna",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sapna.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-02",
+              "name": "Ms. Kiran Yadav",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Kiran%20Yadav.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-03",
+              "name": "Ms. Meenaxi",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Meenaxi.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-04",
+              "name": "Ms. Sarita Mathur",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sarita%20Mathur.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-05",
+              "name": "Ms. Sandeep Kumari",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Sandeep%20Kumari.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-06",
+              "name": "Ms. Seema",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Seema.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-07",
+              "name": "Ms. Savita",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Savita.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-08",
+              "name": "Ms. Santosh",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Santosh.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-09",
+              "name": "Mr. Rishipal",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/TGT_Hindi%20Rishi%20Pal%20Singh.jpg"
+            },
+            {
+              "id": "tgt1-hindi-department-10",
+              "name": "Mr. Parveen Kumar",
+              "subject": "Hindi Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Hindi/Mr_%20Parveen.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-sanskrit-department",
+          "subject": "Sanskrit Department",
+          "teachers": [
+            {
+              "id": "tgt1-sanskrit-department-01",
+              "name": "Ms. Vidyotma",
+              "subject": "Sanskrit Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Vidyotma.jpg"
+            },
+            {
+              "id": "tgt1-sanskrit-department-02",
+              "name": "Ms. Meena",
+              "subject": "Sanskrit Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Meena.jpg"
+            },
+            {
+              "id": "tgt1-sanskrit-department-03",
+              "name": "Ms. Ruchi",
+              "subject": "Sanskrit Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Ruchi.jpg"
+            },
+            {
+              "id": "tgt1-sanskrit-department-04",
+              "name": "Mr. Sudhanshu",
+              "subject": "Sanskrit Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sanskrit/TGT_Sanskrit%20Sudhanshu.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-english-foreign-language-department",
+          "subject": "English & Foreign Language Department",
+          "teachers": [
+            {
+              "id": "tgt1-english-foreign-language-department-01",
+              "name": "Ms. Savita",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Savita.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-02",
+              "name": "Ms. Filisita",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_FilisitaTirkey.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-03",
+              "name": "Ms. Neelam Singh",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_NeelamSingh.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-04",
+              "name": "Ms. Rajesh",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Rajesh.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-05",
+              "name": "Mr. Deepak Gupta",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_DeepakGupta.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-06",
+              "name": "Ms. Tamanna Sharma",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Tammana.jpeg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-07",
+              "name": "Mr. Sunil",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Sunil_Japanese.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-08",
+              "name": "Ms. Garima",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/TGT_English_Garima.jpg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-09",
+              "name": "Ms. Anisha",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Anisha.jpeg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-10",
+              "name": "Ms. Harsha",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Harsha.jpeg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-11",
+              "name": "Ms. Neetu Singh",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Neetu%20singh.jpeg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-12",
+              "name": "Ms. Ranpreet",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Ranpreet.jpeg"
+            },
+            {
+              "id": "tgt1-english-foreign-language-department-13",
+              "name": "Ms. Rinu",
+              "subject": "English & Foreign Language Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/English/Ms_%20Rinu.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-science-department",
+          "subject": "Science Department",
+          "teachers": [
+            {
+              "id": "tgt1-science-department-01",
+              "name": "Ms. Poonam Sharma",
+              "subject": "Science Department",
+              "designation": "VVM In-Charge",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Poonam.jpg"
+            },
+            {
+              "id": "tgt1-science-department-02",
+              "name": "Ms. Kavita",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Kavita.jpg"
+            },
+            {
+              "id": "tgt1-science-department-03",
+              "name": "Ms. Pooja",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Puja.jpg"
+            },
+            {
+              "id": "tgt1-science-department-04",
+              "name": "Ms. Sudesh",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Ms_%20Sudesh.jpeg"
+            },
+            {
+              "id": "tgt1-science-department-05",
+              "name": "Ms. Garima",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Garima.jpg"
+            },
+            {
+              "id": "tgt1-science-department-06",
+              "name": "Mr. Amit",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Amit_Bio.jpg"
+            },
+            {
+              "id": "tgt1-science-department-07",
+              "name": "Ms. Sushma",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Sushma.jpg"
+            },
+            {
+              "id": "tgt1-science-department-08",
+              "name": "Ms. Jyoti",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Jyoti.jpg"
+            },
+            {
+              "id": "tgt1-science-department-09",
+              "name": "Ms. Kajal",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/TGT_Science_Kajal.jpg"
+            },
+            {
+              "id": "tgt1-science-department-10",
+              "name": "Mr. Hemant",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Mr_%20Hemant.jpeg"
+            },
+            {
+              "id": "tgt1-science-department-11",
+              "name": "Mr. Sonu",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Mr_%20Sonu.jpeg"
+            },
+            {
+              "id": "tgt1-science-department-12",
+              "name": "Ms. Sarita Kumari",
+              "subject": "Science Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Science/Ms_%20Sarita%20Kumari.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-maths-department",
+          "subject": "Maths Department",
+          "teachers": [
+            {
+              "id": "tgt1-maths-department-01",
+              "name": "Ms. Geetha",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Geetha.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-02",
+              "name": "Mr. Suresh",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Suresh.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-03",
+              "name": "Ms. Annu",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Annu.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-04",
+              "name": "Ms. Bably",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Bably.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-05",
+              "name": "Ms. Charu",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Charu.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-06",
+              "name": "Ms. Rajesh Kumari",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Rajesh%20Kumari.jpeg"
+            },
+            {
+              "id": "tgt1-maths-department-07",
+              "name": "Ms. Sarita",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Sarita.jpeg"
+            },
+            {
+              "id": "tgt1-maths-department-08",
+              "name": "Mr. Abhishek",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Abhishek.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-09",
+              "name": "Ms. Dayawanti",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/TGT_Maths%20Dayawanti.jpg"
+            },
+            {
+              "id": "tgt1-maths-department-10",
+              "name": "Ms. Anshu Chauhan",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Anshu%20Chauhan.jpeg"
+            },
+            {
+              "id": "tgt1-maths-department-11",
+              "name": "Ms. Arti Kumari",
+              "subject": "Maths Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Maths/Ms_%20Arti%20Kumari.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-reasoning-department",
+          "subject": "Reasoning Department",
+          "teachers": [
+            {
+              "id": "tgt1-reasoning-department-01",
+              "name": "Ms. Rinku",
+              "subject": "Reasoning Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/TGT_Reasoning%20Rinku.jpg"
+            },
+            {
+              "id": "tgt1-reasoning-department-02",
+              "name": "Ms. Sunita",
+              "subject": "Reasoning Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/TGT_Reasoning%20Sunita.jpg"
+            },
+            {
+              "id": "tgt1-reasoning-department-03",
+              "name": "Mr. Neeraj",
+              "subject": "Reasoning Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Reasoning/Mr_%20Neeraj.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-social-science-gk-department",
+          "subject": "Social Science & GK Department",
+          "teachers": [
+            {
+              "id": "tgt1-social-science-gk-department-01",
+              "name": "Ms. Sushma",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Sushma.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-02",
+              "name": "Ms. Divya",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Divya.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-03",
+              "name": "Ms. Jyoti Yadav",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Jyoti%20Yadav.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-04",
+              "name": "Ms. Rashi",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Rashi.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-05",
+              "name": "Ms. Nisha",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Nisha.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-06",
+              "name": "Ms. Neeti Gaur",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Neeti%20Gaur.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-07",
+              "name": "Ms. Neetu",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Neetu.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-08",
+              "name": "Ms. Komal",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Komal.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-09",
+              "name": "Ms. Indu Kaushik",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Indu%20Kaushik.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-10",
+              "name": "Ms. Mani",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Chunamani%20Paliwal.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-11",
+              "name": "Ms. Nisha Khanna",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Nisha%20Khanna.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-12",
+              "name": "Ms. Saroj",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/TGT_SSt%20Saroj.jpg"
+            },
+            {
+              "id": "tgt1-social-science-gk-department-13",
+              "name": "Ms. Ankita Kumari",
+              "subject": "Social Science & GK Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/SSc%20%26%20GK/Ms_%20Ankita%20Kumari.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-computer-department",
+          "subject": "Computer Department",
+          "teachers": [
+            {
+              "id": "tgt1-computer-department-01",
+              "name": "Ms. Vandana",
+              "subject": "Computer Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Vandana%20Sharma.jpg"
+            },
+            {
+              "id": "tgt1-computer-department-02",
+              "name": "Ms. Mamta",
+              "subject": "Computer Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Mamta%20Beri.jpg"
+            },
+            {
+              "id": "tgt1-computer-department-03",
+              "name": "Ms. Maninder",
+              "subject": "Computer Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/TGT_Computer%20Maninder%20Kaur.jpg"
+            },
+            {
+              "id": "tgt1-computer-department-04",
+              "name": "Ms. Shipra",
+              "subject": "Computer Department",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Computers/Ms_%20Shipra.png"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-computer-operator-graphic-designer",
+          "subject": "Computer Operator & Graphic Designer",
+          "teachers": [
+            {
+              "id": "tgt1-computer-operator-graphic-designer-01",
+              "name": "Mr. Surender Kumar",
+              "subject": "Computer Operator & Graphic Designer",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Operator%20%26%20Other/TGT_Operator_Surender_Kumar.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-healthcare-medical-support",
+          "subject": "Healthcare & Medical Support",
+          "teachers": [
+            {
+              "id": "tgt1-healthcare-medical-support-01",
+              "name": "Ms. Deepti",
+              "subject": "Healthcare & Medical Support",
+              "designation": "TGT Faculty (Grades VI–VIII)",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Medical/TGT1_Medical_Deepti.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-sports",
+          "subject": "Sports",
+          "teachers": [
+            {
+              "id": "tgt1-sports-01",
+              "name": "Mr. Rajan",
+              "subject": "Sports",
+              "designation": "Football Coach",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Rajan%20Football%20Coach.jpg"
+            },
+            {
+              "id": "tgt1-sports-02",
+              "name": "Ms. Vijayshree",
+              "subject": "Sports",
+              "designation": "Yoga Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Vijayshree%20Yoga%20Coach.jpeg"
+            },
+            {
+              "id": "tgt1-sports-03",
+              "name": "Mr. Vishwa Deepak Kumar",
+              "subject": "Sports",
+              "designation": "Band Instructor",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Vishwa%20Deepak%20Kumar%20Band%20Instructor.jpg"
+            },
+            {
+              "id": "tgt1-sports-04",
+              "name": "Mr. Satish",
+              "subject": "Sports",
+              "designation": "Skating Coach",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Satish%20Skating%20Coach.jpg"
+            },
+            {
+              "id": "tgt1-sports-05",
+              "name": "Ms. Lalita",
+              "subject": "Sports",
+              "designation": "Yoga Coach",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Lalita%20Yoga%20Coach.jpg"
+            },
+            {
+              "id": "tgt1-sports-06",
+              "name": "Mr. Aman",
+              "subject": "Sports",
+              "designation": "Basketball Coach",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Amandeep.jpeg"
+            },
+            {
+              "id": "tgt1-sports-07",
+              "name": "Mr. Harsh",
+              "subject": "Sports",
+              "designation": "NCC, Athletics Coach",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Sports/TGT_Sports%20Harsh%20NCC%2C%20Athletics%20Coach.jpg"
+            }
+          ]
+        },
+        {
+          "id": "tgt1-activity-department",
+          "subject": "Activity Department",
+          "teachers": [
+            {
+              "id": "tgt1-activity-department-01",
+              "name": "Mr. Sunil",
+              "subject": "Activity Department",
+              "designation": "Dance Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Sunil%20Dance.jpg"
+            },
+            {
+              "id": "tgt1-activity-department-02",
+              "name": "Mr. Bimal",
+              "subject": "Activity Department",
+              "designation": "Dance Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Bimal%20Dance.jpg"
+            },
+            {
+              "id": "tgt1-activity-department-03",
+              "name": "Mr. Ajit",
+              "subject": "Activity Department",
+              "designation": "Music Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Ajit%20Music.jpg"
+            },
+            {
+              "id": "tgt1-activity-department-04",
+              "name": "Mr. Sanjay Rana",
+              "subject": "Activity Department",
+              "designation": "Music Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Sanjay%20Music.jpg"
+            },
+            {
+              "id": "tgt1-activity-department-05",
+              "name": "Ms. Arti",
+              "subject": "Activity Department",
+              "designation": "Fine Arts",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Arti%20Fine%20art.jpg"
+            },
+            {
+              "id": "tgt1-activity-department-06",
+              "name": "Mr. Kamal",
+              "subject": "Activity Department",
+              "designation": "Fine Arts",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/TGT_Activity_Kamal%20Fine%20Art.jpeg"
+            },
+            {
+              "id": "tgt1-activity-department-07",
+              "name": "Mr. Rohit",
+              "subject": "Activity Department",
+              "designation": "Dance Teacher",
+              "qualification": null,
+              "wingId": "tgt1",
+              "wingTitle": "Trained Graduate Level-I (Grades VI–VIII)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/TGT-1/TGT-1_2025/Activity/Mr_%20Rohit%20Dance%20Teacher.jpeg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prt",
+      "title": "Primary Wing (Grades IV–V)",
+      "shortLabel": "Primary Wing (PRT)",
+      "totalRecords": 63,
+      "groups": [
+        {
+          "id": "prt-primary-coordinator-in-charges",
+          "subject": "Primary Coordinator & In-Charges",
+          "teachers": [
+            {
+              "id": "prt-primary-coordinator-in-charges-01",
+              "name": "Ms. Anupama Sharma",
+              "subject": "Primary Coordinator & In-Charges",
+              "designation": "Head (Primary Wing)",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Anupama%20sharma(1).jpeg"
+            },
+            {
+              "id": "prt-primary-coordinator-in-charges-02",
+              "name": "Ms. Sunita Yadav",
+              "subject": "Primary Coordinator & In-Charges",
+              "designation": "Exam Coordinator",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Sunita%20Yadav.jpeg"
+            },
+            {
+              "id": "prt-primary-coordinator-in-charges-03",
+              "name": "Ms. Aakanksha Nigam",
+              "subject": "Primary Coordinator & In-Charges",
+              "designation": "Activity Coordinator",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Aakanksha%20Nigam.jpeg"
+            },
+            {
+              "id": "prt-primary-coordinator-in-charges-04",
+              "name": "Ms. Akshita Sharma",
+              "subject": "Primary Coordinator & In-Charges",
+              "designation": "Academic In-Charge",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/akshita.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "prt-english-department",
+          "subject": "English Department",
+          "teachers": [
+            {
+              "id": "prt-english-department-01",
+              "name": "Ms. Manisha",
+              "subject": "English Department",
+              "designation": "HOD",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng11.png"
+            },
+            {
+              "id": "prt-english-department-02",
+              "name": "Ms. Jyoti Dixit",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng8.png"
+            },
+            {
+              "id": "prt-english-department-03",
+              "name": "Ms. Anju Chauhan",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng1.png"
+            },
+            {
+              "id": "prt-english-department-04",
+              "name": "Ms. Nikita Dulvy",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng6.png"
+            },
+            {
+              "id": "prt-english-department-05",
+              "name": "Ms. Priyanka Chaubey",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng3.png"
+            },
+            {
+              "id": "prt-english-department-06",
+              "name": "Ms. Richa Mishra",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng4.png"
+            },
+            {
+              "id": "prt-english-department-07",
+              "name": "Ms. Geetanjali Sharma",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng7.png"
+            },
+            {
+              "id": "prt-english-department-08",
+              "name": "Mr. Mukul Public Speaking Facilitator",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/mukul.jpeg"
+            },
+            {
+              "id": "prt-english-department-09",
+              "name": "Ms. Mahima",
+              "subject": "English Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/eng12.png"
+            }
+          ]
+        },
+        {
+          "id": "prt-hindi-department",
+          "subject": "Hindi Department",
+          "teachers": [
+            {
+              "id": "prt-hindi-department-01",
+              "name": "Ms. Sapna Tyagi",
+              "subject": "Hindi Department",
+              "designation": "HOD",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind6.png"
+            },
+            {
+              "id": "prt-hindi-department-02",
+              "name": "Ms. Meenakshi Sahay",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind3.png"
+            },
+            {
+              "id": "prt-hindi-department-03",
+              "name": "Ms. Pooja Mahajan",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind4.png"
+            },
+            {
+              "id": "prt-hindi-department-04",
+              "name": "Ms. Poonam Devi",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind5.png"
+            },
+            {
+              "id": "prt-hindi-department-05",
+              "name": "Ms. Savita",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind7.png"
+            },
+            {
+              "id": "prt-hindi-department-06",
+              "name": "Ms. Manjeet",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind8.png"
+            },
+            {
+              "id": "prt-hindi-department-07",
+              "name": "Ms. Munesh",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind9.png"
+            },
+            {
+              "id": "prt-hindi-department-08",
+              "name": "Ms. Asha",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/hind10.JPG"
+            },
+            {
+              "id": "prt-hindi-department-09",
+              "name": "Ms. Bharti Rani",
+              "subject": "Hindi Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/bharti%20rani.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "prt-mathematics-department",
+          "subject": "Mathematics Department",
+          "teachers": [
+            {
+              "id": "prt-mathematics-department-01",
+              "name": "Ms. Kanta",
+              "subject": "Mathematics Department",
+              "designation": "HOD",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math5.png"
+            },
+            {
+              "id": "prt-mathematics-department-02",
+              "name": "Ms. Ruchi Rustagi",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Ruchi(1).jpg"
+            },
+            {
+              "id": "prt-mathematics-department-03",
+              "name": "Ms. Bharti Sharma",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math1.png"
+            },
+            {
+              "id": "prt-mathematics-department-04",
+              "name": "Ms. Neha Chaudhary",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math9.png"
+            },
+            {
+              "id": "prt-mathematics-department-05",
+              "name": "Ms. Madhuri",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math11.png"
+            },
+            {
+              "id": "prt-mathematics-department-06",
+              "name": "Ms. Gopika",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Ms%20Gopika%20rps%20.jpeg"
+            },
+            {
+              "id": "prt-mathematics-department-07",
+              "name": "Ms. Preeti Khurana",
+              "subject": "Mathematics Department",
+              "designation": "Reasoning",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/math2.png"
+            },
+            {
+              "id": "prt-mathematics-department-08",
+              "name": "Ms. Ankita Yadav",
+              "subject": "Mathematics Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Ankita%20yadav.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "prt-science-department",
+          "subject": "Science Department",
+          "teachers": [
+            {
+              "id": "prt-science-department-01",
+              "name": "Ms. Renu",
+              "subject": "Science Department",
+              "designation": "HOD",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci3.png"
+            },
+            {
+              "id": "prt-science-department-02",
+              "name": "Ms. Preeti Gupta",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci2.png"
+            },
+            {
+              "id": "prt-science-department-03",
+              "name": "Ms. Ankita Sinha",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci1.png"
+            },
+            {
+              "id": "prt-science-department-04",
+              "name": "Ms. Sharmila Yadav",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci6.png"
+            },
+            {
+              "id": "prt-science-department-05",
+              "name": "Ms. Meenu Thakur",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci7.png"
+            },
+            {
+              "id": "prt-science-department-06",
+              "name": "Ms Kavita",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci8.png"
+            },
+            {
+              "id": "prt-science-department-07",
+              "name": "Ms. Sarvjeet",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci9.png"
+            },
+            {
+              "id": "prt-science-department-08",
+              "name": "Ms. Deepanshu",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci10.png"
+            },
+            {
+              "id": "prt-science-department-09",
+              "name": "Ms. Jyoti Yadav",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/sci11.png"
+            },
+            {
+              "id": "prt-science-department-10",
+              "name": "Ms. Ganga Rishi Sharma",
+              "subject": "Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/ganga%20shri.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "prt-social-science-department",
+          "subject": "Social Science Department",
+          "teachers": [
+            {
+              "id": "prt-social-science-department-01",
+              "name": "Ms. Raveena",
+              "subject": "Social Science Department",
+              "designation": "HOD",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social7.png"
+            },
+            {
+              "id": "prt-social-science-department-02",
+              "name": "Ms. Shobna Rawat",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social5.png"
+            },
+            {
+              "id": "prt-social-science-department-03",
+              "name": "Ms. Jyoti Yadav",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/7(2).jpg"
+            },
+            {
+              "id": "prt-social-science-department-04",
+              "name": "Ms. Neeta Yadav",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social9.png"
+            },
+            {
+              "id": "prt-social-science-department-05",
+              "name": "Ms. Pratima Sharma",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social8.png"
+            },
+            {
+              "id": "prt-social-science-department-06",
+              "name": "Ms. Ritu Jain",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social6.png"
+            },
+            {
+              "id": "prt-social-science-department-07",
+              "name": "Ms. Sunita Soni",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social3.png"
+            },
+            {
+              "id": "prt-social-science-department-08",
+              "name": "Ms. Sushma",
+              "subject": "Social Science Department",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/social1.png"
+            }
+          ]
+        },
+        {
+          "id": "prt-it-foreign-language-department",
+          "subject": "IT & Foreign Language Department",
+          "teachers": [
+            {
+              "id": "prt-it-foreign-language-department-01",
+              "name": "Ms. Pooja",
+              "subject": "IT & Foreign Language Department",
+              "designation": "Computer",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/it12.png"
+            },
+            {
+              "id": "prt-it-foreign-language-department-02",
+              "name": "Ms. Radhika",
+              "subject": "IT & Foreign Language Department",
+              "designation": "Computer",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/radhika.jpeg"
+            },
+            {
+              "id": "prt-it-foreign-language-department-03",
+              "name": "Mr. Ketan",
+              "subject": "IT & Foreign Language Department",
+              "designation": "Japanese",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/mrketan.JPG"
+            }
+          ]
+        },
+        {
+          "id": "prt-sports-activity-department",
+          "subject": "Sports & Activity Department",
+          "teachers": [
+            {
+              "id": "prt-sports-activity-department-01",
+              "name": "Ms. Prem",
+              "subject": "Sports & Activity Department",
+              "designation": "Yoga Instructor",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/3(2).jpg"
+            },
+            {
+              "id": "prt-sports-activity-department-02",
+              "name": "Ms. Anju Pal",
+              "subject": "Sports & Activity Department",
+              "designation": "Dance",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/1(2).jpg"
+            },
+            {
+              "id": "prt-sports-activity-department-03",
+              "name": "Mr. Mahesh Verma",
+              "subject": "Sports & Activity Department",
+              "designation": "Music",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/games2.png"
+            },
+            {
+              "id": "prt-sports-activity-department-04",
+              "name": "Ms. Pooja",
+              "subject": "Sports & Activity Department",
+              "designation": "Art",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/games3.png"
+            },
+            {
+              "id": "prt-sports-activity-department-05",
+              "name": "Ms. Poorvi",
+              "subject": "Sports & Activity Department",
+              "designation": "Music",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/game4.png"
+            },
+            {
+              "id": "prt-sports-activity-department-06",
+              "name": "Mr Tod Singh",
+              "subject": "Sports & Activity Department",
+              "designation": "Skates",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/game5.png"
+            },
+            {
+              "id": "prt-sports-activity-department-07",
+              "name": "Mr. Rahul",
+              "subject": "Sports & Activity Department",
+              "designation": "Chess Coach",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/rahul.jpeg"
+            },
+            {
+              "id": "prt-sports-activity-department-08",
+              "name": "Ms. Shailja",
+              "subject": "Sports & Activity Department",
+              "designation": "Archery Coach",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/5(2).jpg"
+            },
+            {
+              "id": "prt-sports-activity-department-09",
+              "name": "Ms. Monika",
+              "subject": "Sports & Activity Department",
+              "designation": "Dance",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/4(2).jpg"
+            },
+            {
+              "id": "prt-sports-activity-department-10",
+              "name": "Ms. Devansh",
+              "subject": "Sports & Activity Department",
+              "designation": "Badminton Coach",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Faculty/Devansh.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "prt-g-k",
+          "subject": "G.K.",
+          "teachers": [
+            {
+              "id": "prt-g-k-01",
+              "name": "Ms. Neelam Soni",
+              "subject": "G.K.",
+              "designation": "G.K.",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/gk1.png"
+            }
+          ]
+        },
+        {
+          "id": "prt-computer-operator",
+          "subject": "Computer Operator",
+          "teachers": [
+            {
+              "id": "prt-computer-operator-01",
+              "name": "Mr. Vishal",
+              "subject": "Computer Operator",
+              "designation": "Primary Wing Faculty",
+              "qualification": null,
+              "wingId": "prt",
+              "wingTitle": "Primary Wing (Grades IV–V)",
+              "image": "https://webcp.enablesoft.in/WebsiteImages/56_1/EditorFiles/images/Mr%20Vishal%20Computer%20Operator(1).JPG"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
